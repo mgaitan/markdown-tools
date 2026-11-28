@@ -11200,5 +11200,23 @@
     "article_link": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
     "discussion_link": "https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt",
     "title": "Company Culture = Slack Emoji ÷ sqrt(Headcount)"
+  },
+  "@lobstersgram:1879": {
+    "telegraph_link": "https://telegra.ph/To-save-software-engineering-from-LLMs-we-need-a-mainstream-verifiable-language--Blaine-Hansen-11-28",
+    "article_link": "https://blainehansen.me/post/mainstream-verifiable-language/",
+    "discussion_link": "https://lobste.rs/s/byfdgn/need_for_formally_verifiable_mainstream",
+    "title": "The need for a formally verifiable mainstream programming language"
+  },
+  "@lobstersgram:1880": {
+    "telegraph_link": "https://telegra.ph/AI-made-self-hosting-fun-again---Jan-Lukas-Else-11-28",
+    "article_link": "https://janlukas.blog/posts/ai-self-hosting",
+    "discussion_link": "https://lobste.rs/s/xsjwvi/ai_made_self_hosting_fun_again",
+    "title": "AI made self-hosting fun again"
+  },
+  "@lobstersgram:1881": {
+    "telegraph_link": "https://telegra.ph/Pimalaya-goes-stable---Pimalaya-blog-11-28",
+    "article_link": "https://blog.pimalaya.org/pimalaya-goes-stable/",
+    "discussion_link": "https://lobste.rs/s/kaj037/pimalaya_goes_stable",
+    "title": "Pimalaya goes stable"
   }
 }
