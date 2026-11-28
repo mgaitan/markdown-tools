@@ -418,12 +418,19 @@ async def share_target(request: Request) -> HTMLResponse:
     return _home_response(request, shared_markdown=markdown, shared_label=label)
 
 
-@app.get("/telegraph/", response_class=HTMLResponse, include_in_schema=False)
+@app.get("/t/", response_class=HTMLResponse, include_in_schema=False)
 def telegraph_share_install(request: Request) -> HTMLResponse:
     return templates.TemplateResponse(request, "telegraph_share.html")
 
 
+@app.get("/telegraph/", include_in_schema=False)
+@app.get("/t", include_in_schema=False)
+def redirect_to_telegraph_home() -> RedirectResponse:
+    return RedirectResponse("/t/", status_code=308)
+
+
 @app.post("/telegraph/share", include_in_schema=False)
+@app.post("/t/share", include_in_schema=False)
 async def telegraph_share_target(request: Request) -> Response:
     """Publish a URL shared to the separately installed Telegraph target."""
     async with request.form() as form:

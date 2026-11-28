@@ -11,6 +11,7 @@ from starlette.status import (
     HTTP_200_OK,
     HTTP_202_ACCEPTED,
     HTTP_303_SEE_OTHER,
+    HTTP_308_PERMANENT_REDIRECT,
     HTTP_404_NOT_FOUND,
     HTTP_422_UNPROCESSABLE_CONTENT,
     HTTP_503_SERVICE_UNAVAILABLE,
@@ -203,7 +204,7 @@ def test_home_and_static_assets() -> None:  # noqa: PLR0915
     assert 'rel="manifest" href="/static/manifest.webmanifest?v=2"' in response.text
     assert 'navigator.serviceWorker.register("/service-worker.js?v=5")' in response.text
     assert 'id="new-logo" type="button" aria-label="New document"' in response.text
-    assert 'href="/telegraph/">Install Telegraph share target' in response.text
+    assert 'href="/t/">Install Telegraph share target' in response.text
     assert 'id="install-prompt"' in response.text
     assert 'id="install-button"' in response.text
     assert 'window.addEventListener("beforeinstallprompt"' in response.text
@@ -226,24 +227,36 @@ def test_home_and_static_assets() -> None:  # noqa: PLR0915
 
 
 def test_telegraph_share_target_has_its_own_installation() -> None:
-    response = client.get("/telegraph/")
+    response = client.get("/t/")
     assert response.status_code == HTTP_200_OK
     assert 'rel="manifest" href="/static/telegraph.webmanifest"' in response.text
     manifest = client.get("/static/telegraph.webmanifest").json()
-    assert manifest["id"] == manifest["start_url"] == manifest["scope"] == "/telegraph/"
-    assert manifest["share_target"]["action"] == "/telegraph/share"
+    assert manifest["id"] == "/telegraph/"
+    assert manifest["start_url"] == manifest["scope"] == "/t/"
+    assert manifest["share_target"]["action"] == "/t/share"
     assert manifest["share_target"]["method"] == "POST"
 
 
-@pytest.mark.parametrize("field", ("url", "text"))
-def test_telegraph_share_target_publishes_and_redirects(monkeypatch: pytest.MonkeyPatch, field: str) -> None:
+@pytest.mark.parametrize("path", ("/t", "/telegraph/"))
+def test_telegraph_home_redirects_other_entrypoints(path: str) -> None:
+    response = client.get(path, follow_redirects=False)
+
+    assert response.status_code == HTTP_308_PERMANENT_REDIRECT
+    assert response.headers["location"] == "/t/"
+
+
+@pytest.mark.parametrize(
+    ("path", "field"),
+    (("/t/share", "url"), ("/t/share", "text"), ("/telegraph/share", "url")),
+)
+def test_telegraph_share_target_publishes_and_redirects(monkeypatch: pytest.MonkeyPatch, path: str, field: str) -> None:
     def fake_publish(source: SourceRequest, *, cache_key: str) -> str:
         assert source.url == cache_key == "https://example.com/article"
         return "https://telegra.ph/Article-11-28"
 
     monkeypatch.setattr(app_module, "publish_content", fake_publish)
 
-    response = client.post("/telegraph/share", data={field: "https://example.com/article"}, follow_redirects=False)
+    response = client.post(path, data={field: "https://example.com/article"}, follow_redirects=False)
 
     assert response.status_code == HTTP_303_SEE_OTHER
     assert response.headers["location"] == "https://telegra.ph/Article-11-28"
@@ -251,7 +264,7 @@ def test_telegraph_share_target_publishes_and_redirects(monkeypatch: pytest.Monk
 
 
 def test_telegraph_share_target_requires_a_link() -> None:
-    response = client.post("/telegraph/share", data={"text": "Just text"})
+    response = client.post("/t/share", data={"text": "Just text"})
 
     assert response.status_code == HTTP_422_UNPROCESSABLE_CONTENT
     assert 'role="alert">Share a web link to publish it' in response.text

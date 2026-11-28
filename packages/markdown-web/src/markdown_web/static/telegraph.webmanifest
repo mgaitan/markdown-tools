@@ -2,8 +2,8 @@
   "id": "/telegraph/",
   "name": "Send to Telegraph",
   "short_name": "Send to Telegraph",
-  "start_url": "/telegraph/",
-  "scope": "/telegraph/",
+  "start_url": "/t/",
+  "scope": "/t/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#ffffff",
@@ -12,7 +12,7 @@
     {"src": "/static/logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
   ],
   "share_target": {
-    "action": "/telegraph/share",
+    "action": "/t/share",
     "method": "POST",
     "enctype": "application/x-www-form-urlencoded",
     "params": {"title": "title", "text": "text", "url": "url"}
