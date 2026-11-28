@@ -90,8 +90,7 @@ The web app is installable as a PWA. Its Web Share Target receives audio and
 supported documents through `POST /share`; the route processes the share before
 rendering the editor, so do not persist shared content in browser storage.
 The separate install at `/t/` receives links through `POST /t/share` and
-immediately publishes them to Telegraph. Keep the manifest ID `/telegraph/`
-stable so existing installations can update.
+immediately publishes them to Telegraph.
 
 After changing a cloud environment variable, deploy again if the platform does
 not automatically restart the app. Check the public URL and deployment logs
