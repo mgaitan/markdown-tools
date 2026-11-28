@@ -11218,5 +11218,23 @@
     "article_link": "https://blog.pimalaya.org/pimalaya-goes-stable/",
     "discussion_link": "https://lobste.rs/s/kaj037/pimalaya_goes_stable",
     "title": "Pimalaya goes stable"
+  },
+  "@lobstersgram:1882": {
+    "telegraph_link": "https://telegra.ph/ORCA-11-28",
+    "article_link": "https://orcaresist.org/index.html",
+    "discussion_link": "https://lobste.rs/s/8slbeg/orca_securedrop_tor_whistleblowing",
+    "title": "ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers"
+  },
+  "@lobstersgram:1883": {
+    "telegraph_link": "https://telegra.ph/Taking-Email-Back--Linux-Magazine-11-28",
+    "article_link": "https://www.linux-magazine.com/Online/Features/Taking-Email-Back",
+    "discussion_link": "https://lobste.rs/s/afxeri/taking_email_back",
+    "title": "Taking Email Back"
+  },
+  "@lobstersgram:1884": {
+    "telegraph_link": "https://telegra.ph/What-are-you-doing-this-weekend--Lobsters-11-28",
+    "article_link": "https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend",
+    "discussion_link": "https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend",
+    "title": "What are you doing this weekend?"
   }
 }
