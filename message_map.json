@@ -11236,5 +11236,35 @@
     "article_link": "https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend",
     "discussion_link": "https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend",
     "title": "What are you doing this weekend?"
+  },
+  "@lobstersgram:1885": {
+    "telegraph_link": "https://telegra.ph/Let-me-Give-You-Worms--Untested-11-29",
+    "article_link": "https://untested.sonnet.io/notes/let-me-give-you-worms/",
+    "discussion_link": "https://lobste.rs/s/82zm3l/let_me_give_you_worms",
+    "title": "Let me Give You Worms"
+  },
+  "@lobstersgram:1886": {
+    "telegraph_link": "https://telegra.ph/Pop-OS-2604-LTS-Has-Landed---System76-Blog-11-29",
+    "article_link": "https://system76.com/blog/post/pop_os-26-04-lts-has-landed",
+    "discussion_link": "https://lobste.rs/s/hizg2w/pop_os_26_04_lts_has_landed",
+    "title": "Pop!_OS 26.04 LTS Has Landed"
+  },
+  "@lobstersgram:1887": {
+    "telegraph_link": "https://telegra.ph/Tiny-Hat-11-29",
+    "article_link": "https://roboticoverlords.org/tinyhat/",
+    "discussion_link": "https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro",
+    "title": "Tiny Hat: a new Linux distro dedicated to retro gamedev"
+  },
+  "@lobstersgram:1888": {
+    "telegraph_link": "https://telegra.ph/The-State-of-Allocators-in-2026---Finally-Stabilised-11-29",
+    "article_link": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+    "discussion_link": "https://lobste.rs/s/u746hs/state_allocators_2026_finally",
+    "title": "The State of Allocators in 2026 - Finally Stabilised"
+  },
+  "@lobstersgram:1889": {
+    "telegraph_link": "https://telegra.ph/Odins-soa-Compared-With-ISPC--Odin-Programming-Language-11-29",
+    "article_link": "https://odin-lang.org/news/soa-and-ispc/",
+    "discussion_link": "https://lobste.rs/s/k0bkyg/odin_s_soa_compared_with_ispc",
+    "title": "Odin's #soa Compared With ISPC"
   }
 }
