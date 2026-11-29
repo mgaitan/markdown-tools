@@ -11266,5 +11266,29 @@
     "article_link": "https://odin-lang.org/news/soa-and-ispc/",
     "discussion_link": "https://lobste.rs/s/k0bkyg/odin_s_soa_compared_with_ispc",
     "title": "Odin's #soa Compared With ISPC"
+  },
+  "@lobstersgram:1890": {
+    "telegraph_link": "https://telegra.ph/Classic-Shift-Ciphers-with-lens-and-finite-typelits--Blog--jackkellyname-11-29",
+    "article_link": "https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html",
+    "discussion_link": "https://lobste.rs/s/obmxh1/classic_shift_ciphers_with_lens_finite",
+    "title": "Classic Shift Ciphers with lens and finite-typelits"
+  },
+  "@lobstersgram:1891": {
+    "telegraph_link": "https://telegra.ph/September-29-Outage-Incident-Report-What-we-learnt--Spotify-Engineering-11-29-2",
+    "article_link": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+    "discussion_link": "https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt",
+    "title": "Spotify September Outage: What we learnt"
+  },
+  "@lobstersgram:1892": {
+    "telegraph_link": "https://telegra.ph/Objections-to-php-application-being-published-on-ICANN-site---roddie-digital-on-domains-11-29",
+    "article_link": "https://pub.roddie.digital/3n3aavxi6hc2g",
+    "discussion_link": "https://lobste.rs/s/d0phlt/objections_php_application_being",
+    "title": "Objections to .php application being published on ICANN site"
+  },
+  "@lobstersgram:1893": {
+    "telegraph_link": "https://telegra.ph/Why-optimistic-updates-are-corrosive-11-29",
+    "article_link": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
+    "discussion_link": "https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive",
+    "title": "Why optimistic updates are corrosive"
   }
 }
