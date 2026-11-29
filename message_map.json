@@ -11290,5 +11290,23 @@
     "article_link": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
     "discussion_link": "https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive",
     "title": "Why optimistic updates are corrosive"
+  },
+  "@lobstersgram:1894": {
+    "telegraph_link": "https://telegra.ph/AT-Protocol-Spaces-A-Field-Guide--atprotohow-11-29",
+    "article_link": "https://atproto.how/atproto-spaces-field-guide",
+    "discussion_link": "https://lobste.rs/s/eyiwej/at_protocol_spaces_field_guide",
+    "title": "AT Protocol Spaces: A Field Guide"
+  },
+  "@lobstersgram:1895": {
+    "telegraph_link": "https://telegra.ph/Metafun--Premiers-pas-11-29-2",
+    "article_link": "https://www.lesfichesabebert.fr/TeX/metafun/MetaFunPremierPas.html",
+    "discussion_link": "https://lobste.rs/s/xqkenq/metafun_premiers_pas",
+    "title": "Metafun : Premiers pas"
+  },
+  "@lobstersgram:1896": {
+    "telegraph_link": "https://telegra.ph/The-Agent-Use-of-Agent-Beings-Agent-Cybernetics-Is-the-Missing-Science-of-Foundation-Agents-11-29-2",
+    "article_link": "https://arxiv.org/html/2605.10754",
+    "discussion_link": "https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics",
+    "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents"
   }
 }
