@@ -11338,5 +11338,35 @@
     "article_link": "https://pithlessly.github.io/donkey-sentences-and-modules",
     "discussion_link": "https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules",
     "title": "Donkey Sentences and ML Modules"
+  },
+  "@lobstersgram:1902": {
+    "telegraph_link": "https://telegra.ph/A-fork2-in-the-road-Regimented-stability-versus-relentless-progress---brandurorg-11-30",
+    "article_link": "https://brandur.org/fragments/fork-in-the-road",
+    "discussion_link": "https://lobste.rs/s/uxrpca/fork_2_road",
+    "title": "A `fork(2)` in the road"
+  },
+  "@lobstersgram:1903": {
+    "telegraph_link": "https://telegra.ph/The-Contributor-Pledge--Andrew-Nesbitt-11-30",
+    "article_link": "https://nesbitt.io/2026/11/30/the-contributor-pledge.html",
+    "discussion_link": "https://lobste.rs/s/sohgep/contributor_pledge",
+    "title": "The Contributor Pledge"
+  },
+  "@lobstersgram:1904": {
+    "telegraph_link": "https://telegra.ph/If-you-want-failover-to-work-use-it-often--Benjamin-Cane-11-30",
+    "article_link": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "discussion_link": "https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often",
+    "title": "If you want failover to work, use it often"
+  },
+  "@lobstersgram:1905": {
+    "telegraph_link": "https://telegra.ph/How-Immutable-is-Your-Immutable-Root-of-Trust--Daniel-Mangum-11-30",
+    "article_link": "https://danielmangum.com/posts/how-immutable-rot/",
+    "discussion_link": "https://lobste.rs/s/f3putv/how_immutable_is_your_immutable_root",
+    "title": "How Immutable is Your Immutable Root of Trust?"
+  },
+  "@lobstersgram:1906": {
+    "telegraph_link": "https://telegra.ph/Quantum-Computing-for-Software-Engineers---Leanpub-11-30",
+    "article_link": "https://leanpub.com/quantum-computing-for-software-engineers",
+    "discussion_link": "https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for",
+    "title": "I wrote a (free) book on Quantum Computing for Software Engineers"
   }
 }
