@@ -11368,5 +11368,29 @@
     "article_link": "https://leanpub.com/quantum-computing-for-software-engineers",
     "discussion_link": "https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for",
     "title": "I wrote a (free) book on Quantum Computing for Software Engineers"
+  },
+  "@lobstersgram:1907": {
+    "telegraph_link": "https://telegra.ph/Writing-a-primitive-Forth-in-JavaScript-12-01-2",
+    "article_link": "https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/",
+    "discussion_link": "https://lobste.rs/s/sc4p3j/writing_primitive_forth_javascript_2024",
+    "title": "Writing a primitive Forth in JavaScript (2024)"
+  },
+  "@lobstersgram:1908": {
+    "telegraph_link": "https://telegra.ph/I-ported-my-Vulkan-game-engine-to-macOS-in-one-day---Games-by-Mason-12-01",
+    "article_link": "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
+    "discussion_link": "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one",
+    "title": "I ported my Vulkan game engine to macOS in one day"
+  },
+  "@lobstersgram:1909": {
+    "telegraph_link": "https://telegra.ph/Is-RSA-in-Jeopardy--Lobsters-12-01",
+    "article_link": "https://lobste.rs/s/jsq2jy/is_rsa_jeopardy",
+    "discussion_link": "https://lobste.rs/s/jsq2jy/is_rsa_jeopardy",
+    "title": "Is RSA in Jeopardy?"
+  },
+  "@lobstersgram:1910": {
+    "telegraph_link": "https://telegra.ph/Gram-361-released-12-01",
+    "article_link": "https://gram-editor.com/posts/release-3.6.1/",
+    "discussion_link": "https://lobste.rs/s/6eokxr/gram_3_6_1_released",
+    "title": "Gram 3.6.1 released"
   }
 }
