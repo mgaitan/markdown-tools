@@ -11422,5 +11422,17 @@
     "article_link": "https://www.youtube.com/watch?v=00KJ8h5QXcE&list=PLN7owJBX-Fcc",
     "discussion_link": "https://lobste.rs/s/9m96am/advent_microarchitecture",
     "title": "Advent of microarchitecture"
+  },
+  "@lobstersgram:1916": {
+    "telegraph_link": "https://telegra.ph/ty-10-an-extremely-fast-Python-type-checker-and-language-server-12-03",
+    "article_link": "https://astral.sh/blog/ty-1.0",
+    "discussion_link": "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker",
+    "title": "ty 1.0: an extremely fast Python type checker and language server"
+  },
+  "@lobstersgram:1917": {
+    "telegraph_link": "https://telegra.ph/and-the-proof-is-checked-in-Lean--Xena-12-03",
+    "article_link": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
+    "discussion_link": "https://lobste.rs/s/bmrool/proof_is_checked_lean",
+    "title": "“…and the proof is checked in Lean”"
   }
 }
