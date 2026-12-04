@@ -11458,5 +11458,35 @@
     "article_link": "https://nobe4.fr/posts/nixos-specialisations/",
     "discussion_link": "https://lobste.rs/s/7d5wao/nixos_specialisations",
     "title": "NixOS specialisations"
+  },
+  "@lobstersgram:1922": {
+    "telegraph_link": "https://telegra.ph/Kyle-Cascade---Solving-the-1-Billion-Concurrent-Connections-C1B-Problem-On-My-Laptop-12-04",
+    "article_link": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+    "discussion_link": "https://lobste.rs/s/cytisv/solving_1_billion_concurrent",
+    "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop"
+  },
+  "@lobstersgram:1923": {
+    "telegraph_link": "https://telegra.ph/An-email-calendar-and-contacts-all-in-one-engine-is-exciting-actually---Ergaster-12-04",
+    "article_link": "https://ergaster.org/thoughts/pimalaya-first-stable-release/",
+    "discussion_link": "https://lobste.rs/s/2uwktl/email_calendar_contacts_all_one_engine_is",
+    "title": "An email, calendar, and contacts all-in-one engine is exciting, actually"
+  },
+  "@lobstersgram:1924": {
+    "telegraph_link": "https://telegra.ph/Post-Quantum-WireGuard-WireGuard-v2-ongoing-AI-discoveries-and-so-forth-12-04",
+    "article_link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "discussion_link": "https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
+  },
+  "@lobstersgram:1925": {
+    "telegraph_link": "https://telegra.ph/WebGPU---Futhark-on-your-GPU-in-your-browser-12-04",
+    "article_link": "https://futhark-lang.org/blog/2026-12-04-webgpu.html",
+    "discussion_link": "https://lobste.rs/s/bjeq2x/webgpu_futhark_on_your_gpu_your_browser",
+    "title": "WebGPU - Futhark on your GPU in your browser"
+  },
+  "@lobstersgram:1926": {
+    "telegraph_link": "https://telegra.ph/A-Vision-for-Pascal-2030-at-EKON-12-04-3",
+    "article_link": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+    "discussion_link": "https://lobste.rs/s/vqonc4/what_could_object_pascal_look_like_2030",
+    "title": "What Could Object Pascal Look Like in 2030?"
   }
 }
