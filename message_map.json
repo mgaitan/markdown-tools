@@ -11434,5 +11434,29 @@
     "article_link": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
     "discussion_link": "https://lobste.rs/s/bmrool/proof_is_checked_lean",
     "title": "“…and the proof is checked in Lean”"
+  },
+  "@lobstersgram:1918": {
+    "telegraph_link": "https://telegra.ph/Take-care-redacting-WebP-images-12-04",
+    "article_link": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+    "discussion_link": "https://lobste.rs/s/pyhph5/take_care_redacting_webp_images",
+    "title": "Take care redacting WebP images"
+  },
+  "@lobstersgram:1919": {
+    "telegraph_link": "https://telegra.ph/Behind-the-tools-that-made-Thief-and-System-Shock-12-04",
+    "article_link": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
+    "discussion_link": "https://lobste.rs/s/wdc2vi/behind_tools_made_thief_system_shock",
+    "title": "Behind the tools that made Thief and System Shock"
+  },
+  "@lobstersgram:1920": {
+    "telegraph_link": "https://telegra.ph/Ephyra-A-new-agentic-property-based-testing-library-to-find-the-bugs-you-missed--Datadog-12-04",
+    "article_link": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+    "discussion_link": "https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based",
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed"
+  },
+  "@lobstersgram:1921": {
+    "telegraph_link": "https://telegra.ph/NixOS-specialisations--nobe4-12-04",
+    "article_link": "https://nobe4.fr/posts/nixos-specialisations/",
+    "discussion_link": "https://lobste.rs/s/7d5wao/nixos_specialisations",
+    "title": "NixOS specialisations"
   }
 }
