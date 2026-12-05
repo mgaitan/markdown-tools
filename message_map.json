@@ -11512,5 +11512,23 @@
     "article_link": "https://kitsonkelly.com/posts/demise-of-deno",
     "discussion_link": "https://lobste.rs/s/ikt7eo/demise_deno",
     "title": "The Demise of Deno"
+  },
+  "@lobstersgram:1931": {
+    "telegraph_link": "https://telegra.ph/ZX-Spectrum-Next-why-the-Speccy-still-has-a-future-12-05",
+    "article_link": "https://www.spritefountain.com/zx-spectrum-next/",
+    "discussion_link": "https://lobste.rs/s/cujf0y/zx_spectrum_next_why_speccy_still_has",
+    "title": "ZX Spectrum Next: why the Speccy still has a future"
+  },
+  "@lobstersgram:1932": {
+    "telegraph_link": "https://telegra.ph/I-cant-type-Hindustani-into-my-terminal-emulator-and-that-makes-me-very-sad---Ankur-Sethis-Lab-Notebook-12-05",
+    "article_link": "https://ankursethi.com/blog/terminal-emulators-complex-scripts/",
+    "discussion_link": "https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal",
+    "title": "I can’t type Hindustani into my terminal emulator, and that makes me very sad"
+  },
+  "@lobstersgram:1933": {
+    "telegraph_link": "https://telegra.ph/Formally-verifying-ErlangElixir-programs-with-embedded-Lean-proofs---Dashbit-Blog-12-05",
+    "article_link": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+    "discussion_link": "https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir",
+    "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs"
   }
 }
