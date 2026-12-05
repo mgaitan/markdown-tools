@@ -11530,5 +11530,35 @@
     "article_link": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
     "discussion_link": "https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir",
     "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs"
+  },
+  "@lobstersgram:1934": {
+    "telegraph_link": "https://telegra.ph/The-T480-Is-Back-My-FreeBSD-151-Laptop-From-Boot-to-Browser--Larvitz-Blog-12-05",
+    "article_link": "https://hofstede.it/the-t480-is-back-my-freebsd-151-laptop-from-boot-to-browser/",
+    "discussion_link": "https://lobste.rs/s/i5xgee/t480_is_back_my_freebsd_15_1_laptop_from",
+    "title": "The T480 Is Back: My FreeBSD 15.1 Laptop, From Boot to Browser"
+  },
+  "@lobstersgram:1935": {
+    "telegraph_link": "https://telegra.ph/1111-is-a-palindrome---akrm-al-hakimi-12-05",
+    "article_link": "https://cachebag.sh/journal/palindrome/",
+    "discussion_link": "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
+    "title": "1.1.1.1 is a palindrome"
+  },
+  "@lobstersgram:1936": {
+    "telegraph_link": "https://telegra.ph/An-interactive-reading-of-the-leaked-Windows-XP-source-code--La-Vita-Nouva-12-05",
+    "article_link": "https://lr0.org/blog/p/winxp/",
+    "discussion_link": "https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp",
+    "title": "An interactive reading of the leaked Windows XP source code"
+  },
+  "@lobstersgram:1937": {
+    "telegraph_link": "https://telegra.ph/Odin-Just-Broke-Its-ABI-On-Purpose-12-05",
+    "article_link": "https://www.youtube.com/watch?v=OC0j7A2hn3A&feature=youtu.be",
+    "discussion_link": "https://lobste.rs/s/wqttkg/odin_just_broke_its_abi_on_purpose",
+    "title": "Odin Just Broke Its ABI (On Purpose)"
+  },
+  "@lobstersgram:1938": {
+    "telegraph_link": "https://telegra.ph/How-I-almost-found-the-eMudhra-d4-Private-Key---Hannos-blog-12-05",
+    "article_link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "discussion_link": "https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key",
+    "title": "How I almost found the eMudhra d=4 Private Key"
   }
 }
