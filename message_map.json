@@ -11488,5 +11488,29 @@
     "article_link": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
     "discussion_link": "https://lobste.rs/s/vqonc4/what_could_object_pascal_look_like_2030",
     "title": "What Could Object Pascal Look Like in 2030?"
+  },
+  "@lobstersgram:1927": {
+    "telegraph_link": "https://telegra.ph/Oxetenes-website-12-05",
+    "article_link": "https://oxetene.net/why-x86-is-unfathomably-bloated/",
+    "discussion_link": "https://lobste.rs/s/q0vhdo/why_x86_is_unfathomably_bloated",
+    "title": "Why x86 is unfathomably bloated"
+  },
+  "@lobstersgram:1928": {
+    "telegraph_link": "https://telegra.ph/Interview-with-Dov-Alperin-from-Materialize-on-streaming-databases---The-Consensus-12-05",
+    "article_link": "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
+    "discussion_link": "https://lobste.rs/s/0niwef/interview_with_dov_alperin_from",
+    "title": "Interview with Dov Alperin from Materialize on (streaming) databases"
+  },
+  "@lobstersgram:1929": {
+    "telegraph_link": "https://telegra.ph/A-Statement-on-Replacing-Ed25519-and-on-Quantum-Secure-polyproto--polyproto-12-05",
+    "article_link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+    "discussion_link": "https://lobste.rs/s/uir4sf/statement_on_replacing_ed25519_on",
+    "title": "A Statement on Replacing Ed25519, and on Quantum-Secure polyproto"
+  },
+  "@lobstersgram:1930": {
+    "telegraph_link": "https://telegra.ph/The-Demise-of-Deno-12-05",
+    "article_link": "https://kitsonkelly.com/posts/demise-of-deno",
+    "discussion_link": "https://lobste.rs/s/ikt7eo/demise_deno",
+    "title": "The Demise of Deno"
   }
 }
