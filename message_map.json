@@ -11608,5 +11608,29 @@
     "article_link": "https://www.timdbg.com/posts/dbgos-actor-model/",
     "discussion_link": "https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model",
     "title": "An OS with no threads - The Actor Model"
+  },
+  "@lobstersgram:1947": {
+    "telegraph_link": "https://telegra.ph/Gnuxie--Draupnir-Capitulation-Address-Jetzt-erst-recht-Realise-Software-for-Social-Need-12-06",
+    "article_link": "https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html",
+    "discussion_link": "https://lobste.rs/s/0ltzfu/capitulation_address_realise_software",
+    "title": "Capitulation Address: Realise Software for Social Need"
+  },
+  "@lobstersgram:1948": {
+    "telegraph_link": "https://telegra.ph/Programming-Domain-Warping-Water-Fire-and-everything-in-between-12-06",
+    "article_link": "https://www.youtube.com/watch?v=AVTuFuE55Pg",
+    "discussion_link": "https://lobste.rs/s/y3rwr8/programming_domain_warping_water_fire",
+    "title": "Programming Domain Warping: Water, Fire and everything in between"
+  },
+  "@lobstersgram:1949": {
+    "telegraph_link": "https://telegra.ph/Steam-WebKit-and-the-Road-to-Mac-OS-9--Darling-Development-Blog-12-06",
+    "article_link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+    "discussion_link": "https://lobste.rs/s/wqbkt0/steam_webkit_road_mac_os_9",
+    "title": "Steam, WebKit and the Road to Mac OS 9"
+  },
+  "@lobstersgram:1950": {
+    "telegraph_link": "https://telegra.ph/ASCII-Validation-from-25-to-114-GBs-with-SIMD--modulovalue-12-06",
+    "article_link": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+    "discussion_link": "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd",
+    "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD"
   }
 }
