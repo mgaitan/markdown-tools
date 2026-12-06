@@ -11560,5 +11560,35 @@
     "article_link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
     "discussion_link": "https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key",
     "title": "How I almost found the eMudhra d=4 Private Key"
+  },
+  "@lobstersgram:1939": {
+    "telegraph_link": "https://telegra.ph/What-are-you-doing-this-weekend--Lobsters-12-06",
+    "article_link": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
+    "discussion_link": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
+    "title": "What are you doing this weekend?"
+  },
+  "@lobstersgram:1940": {
+    "telegraph_link": "https://telegra.ph/Wax-A-User-Friendly-Syntax-for-WebAssembly--Tarides-12-06",
+    "article_link": "https://tarides.com/blog/2026-11-26-wax/",
+    "discussion_link": "https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly",
+    "title": "Wax: A User-Friendly Syntax for WebAssembly"
+  },
+  "@lobstersgram:1941": {
+    "telegraph_link": "https://telegra.ph/Rex-is-now-available-to-everyone---Superlogical-12-06",
+    "article_link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "discussion_link": "https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone",
+    "title": "Rex is now available to everyone"
+  },
+  "@lobstersgram:1942": {
+    "telegraph_link": "https://telegra.ph/Towards-Proof-of-Authorship-12-06",
+    "article_link": "https://evancz.dev/towards-proof-of-authorship",
+    "discussion_link": "https://lobste.rs/s/emsxni/towards_proof_authorship",
+    "title": "Towards Proof of Authorship"
+  },
+  "@lobstersgram:1943": {
+    "telegraph_link": "https://telegra.ph/Getting-Started-with-LuaJ-12-06",
+    "article_link": "http://luaj.org/luaj/3.0/README.html",
+    "discussion_link": "https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me",
+    "title": "luaj, an implementation of Lua for JVM/J2ME"
   }
 }
