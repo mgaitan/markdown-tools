@@ -11650,5 +11650,17 @@
     "article_link": "https://r1w1s1.github.io/articles/nixos-manifesto/",
     "discussion_link": "https://lobste.rs/s/i0afzx/nixos_is_not_just_distro_it_s_manifesto",
     "title": "NixOS is not just a distro — it's a manifesto"
+  },
+  "@lobstersgram:1954": {
+    "telegraph_link": "https://telegra.ph/Fun-fact-HTML-DOM-addEventListener-discards-duplicates---The-Old-New-Thing-12-07",
+    "article_link": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
+    "discussion_link": "https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates",
+    "title": "addEventListener discards duplicates"
+  },
+  "@lobstersgram:1955": {
+    "telegraph_link": "https://telegra.ph/The-command-element-HeydonWorks-12-07",
+    "article_link": "https://heydonworks.com/article/the-command-element/",
+    "discussion_link": "https://lobste.rs/s/rmmym3/command_element",
+    "title": "The command element"
   }
 }
