@@ -11632,5 +11632,23 @@
     "article_link": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
     "discussion_link": "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd",
     "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD"
+  },
+  "@lobstersgram:1951": {
+    "telegraph_link": "https://telegra.ph/Snapshot-Tests-in-Gleam-Smarter-Testing-Less-Work-12-07",
+    "article_link": "https://www.youtube.com/watch?is=CDIjpVUtGJiHU2DW&v=0eosFpn0ywo&feature=youtu.be",
+    "discussion_link": "https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing",
+    "title": "Snapshot tests in Gleam: smarter testing, less work"
+  },
+  "@lobstersgram:1952": {
+    "telegraph_link": "https://telegra.ph/Software-purpose-built-for-Nix--Farid-Zakarias-Blog-12-07",
+    "article_link": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+    "discussion_link": "https://lobste.rs/s/9brqxl/software_purpose_built_for_nix",
+    "title": "Software purpose built for Nix"
+  },
+  "@lobstersgram:1953": {
+    "telegraph_link": "https://telegra.ph/NixOS-is-not-just-a-distro---its-a-manifesto--writings-12-07",
+    "article_link": "https://r1w1s1.github.io/articles/nixos-manifesto/",
+    "discussion_link": "https://lobste.rs/s/i0afzx/nixos_is_not_just_distro_it_s_manifesto",
+    "title": "NixOS is not just a distro — it's a manifesto"
   }
 }
