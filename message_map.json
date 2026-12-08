@@ -11662,5 +11662,29 @@
     "article_link": "https://heydonworks.com/article/the-command-element/",
     "discussion_link": "https://lobste.rs/s/rmmym3/command_element",
     "title": "The command element"
+  },
+  "@lobstersgram:1956": {
+    "telegraph_link": "https://telegra.ph/Steadfast-Update-III---Its-Coming-Together---Noteflakes-12-08",
+    "article_link": "https://noteflakes.com/articles/2026-12-07-steadfast-update-3",
+    "discussion_link": "https://lobste.rs/s/e9pgdz/steadfast_update_iii_it_s_coming_together",
+    "title": "Steadfast Update III - It's Coming Together"
+  },
+  "@lobstersgram:1957": {
+    "telegraph_link": "https://telegra.ph/A-shallow-dive-into-formal-verification-12-08",
+    "article_link": "https://vitalik.eth.limo/general/2026/05/18/fv.html",
+    "discussion_link": "https://lobste.rs/s/7qmuih/shallow_dive_into_formal_verification",
+    "title": "A shallow dive into formal verification"
+  },
+  "@lobstersgram:1958": {
+    "telegraph_link": "https://telegra.ph/More-progress-on-the-book--Patterns-in-Functional-Programming-12-08",
+    "article_link": "https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book/",
+    "discussion_link": "https://lobste.rs/s/5bvl2n/more_progress_on_book",
+    "title": "More progress on the book"
+  },
+  "@lobstersgram:1959": {
+    "telegraph_link": "https://telegra.ph/Finding-a-zero-day-RCE-in-Zooms-custom-video-codec--MrBruhs-Epic-Blog-12-08",
+    "article_link": "https://mrbruh.com/zoom/",
+    "discussion_link": "https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video",
+    "title": "Finding a zero-day RCE in Zoom's custom video codec"
   }
 }
