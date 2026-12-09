@@ -11710,5 +11710,29 @@
     "article_link": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
     "discussion_link": "https://lobste.rs/s/nfuztb/how_i_found_rce_on_www_google_com",
     "title": "How I Found an RCE on www.google.com"
+  },
+  "@lobstersgram:1964": {
+    "telegraph_link": "https://telegra.ph/GitHub-needs-collective-moderation-primitives-12-09",
+    "article_link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+    "discussion_link": "https://lobste.rs/s/xjqjem/github_needs_collective_moderation",
+    "title": "GitHub needs collective moderation primitives"
+  },
+  "@lobstersgram:1965": {
+    "telegraph_link": "https://telegra.ph/How-to-Stop-Generic-Type-Explosion-in-Rust---Edmond-Vong-12-09",
+    "article_link": "https://edvong.com/stop-generic-type-explosion/",
+    "discussion_link": "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust",
+    "title": "How to Stop Generic Type Explosion in Rust"
+  },
+  "@lobstersgram:1966": {
+    "telegraph_link": "https://telegra.ph/Modern-cryptography-is-fast-so-you-have-no-excuse-for-continuing-to-use-C-and-Assembly-12-09",
+    "article_link": "https://kerkour.com/rust-fast-cryptography",
+    "discussion_link": "https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no",
+    "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly"
+  },
+  "@lobstersgram:1967": {
+    "telegraph_link": "https://telegra.ph/TCP-port-hijack-CVE-2026-143532-12-09",
+    "article_link": "https://agus.red/writeups/tcp-port-hijack/",
+    "discussion_link": "https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve",
+    "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)"
   }
 }
