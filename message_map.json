@@ -11734,5 +11734,35 @@
     "article_link": "https://agus.red/writeups/tcp-port-hijack/",
     "discussion_link": "https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve",
     "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)"
+  },
+  "@lobstersgram:1968": {
+    "telegraph_link": "https://telegra.ph/Life-in-the-fastlanes--Spiral-12-09",
+    "article_link": "https://spiraldb.com/blog/life-in-the-fastlanes",
+    "discussion_link": "https://lobste.rs/s/gkzv9c/life_fastlanes_2024",
+    "title": "Life in the fastlanes (2024)"
+  },
+  "@lobstersgram:1969": {
+    "telegraph_link": "https://telegra.ph/From-Sequential-to-Parallel-Maximum-Subarray-Sum---Lilje-Due-12-09",
+    "article_link": "https://liljedue.dk/blog/maximum-subarray-sum/",
+    "discussion_link": "https://lobste.rs/s/slm5p9/from_sequential_parallel_maximum",
+    "title": "From Sequential to Parallel Maximum Subarray Sum"
+  },
+  "@lobstersgram:1970": {
+    "telegraph_link": "https://telegra.ph/If-you-use-Tokio-you-should-override-the-default-allocator-12-09",
+    "article_link": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+    "discussion_link": "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override",
+    "title": "If you use Tokio, you should override the default allocator"
+  },
+  "@lobstersgram:1971": {
+    "telegraph_link": "https://telegra.ph/Sans-AI-reads-fine-to-AI-It-doesnt-read-at-all-to-me---The-Inclusive-Lens-12-09",
+    "article_link": "https://xogium.me/sans-ai-reads-fine-to-ai",
+    "discussion_link": "https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all",
+    "title": "Sans AI reads fine to AI. It doesn't read at all to me"
+  },
+  "@lobstersgram:1972": {
+    "telegraph_link": "https://telegra.ph/Live-by-the-Sord--Leaded-Solder-12-09",
+    "article_link": "https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html",
+    "discussion_link": "https://lobste.rs/s/99gsup/homebrew_16k_sord_m5_cartridge_board",
+    "title": "A homebrew 16K Sord M5 cartridge board"
   }
 }
