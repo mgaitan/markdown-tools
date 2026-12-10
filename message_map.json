@@ -11764,5 +11764,29 @@
     "article_link": "https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html",
     "discussion_link": "https://lobste.rs/s/99gsup/homebrew_16k_sord_m5_cartridge_board",
     "title": "A homebrew 16K Sord M5 cartridge board"
+  },
+  "@lobstersgram:1973": {
+    "telegraph_link": "https://telegra.ph/Formatting-code-blocks-in-HTML---ratfactor-12-10",
+    "article_link": "https://ratfactor.com/cards/html-code-blocks",
+    "discussion_link": "https://lobste.rs/s/1uvn7d/formatting_code_blocks_html",
+    "title": "Formatting code blocks in HTML"
+  },
+  "@lobstersgram:1974": {
+    "telegraph_link": "https://telegra.ph/Hardware-State-Read-Out-in-Kernel-Mode-Setting-KMS--Maxime-Ripards-Blog-12-10",
+    "article_link": "https://www.mripard.dev/2026/12/09/drm-state-readout.html",
+    "discussion_link": "https://lobste.rs/s/i6eqse/hardware_state_read_out_kernel_mode",
+    "title": "Hardware State Read-Out in Kernel Mode-Setting (KMS)"
+  },
+  "@lobstersgram:1975": {
+    "telegraph_link": "https://telegra.ph/Who-compiled-the-compiler-Verifying-the-OCaml-bootstrap--LexiFi-12-10",
+    "article_link": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+    "discussion_link": "https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml",
+    "title": "Who compiled the compiler? Verifying the OCaml bootstrap"
+  },
+  "@lobstersgram:1976": {
+    "telegraph_link": "https://telegra.ph/Cheerio-pyio--Hugo-van-Kemenade-12-10",
+    "article_link": "https://hugovk.dev/blog/2026/cheerio-pyio/",
+    "discussion_link": "https://lobste.rs/s/ywxsxr/cheerio_pyio",
+    "title": "Cheerio, _pyio"
   }
 }
