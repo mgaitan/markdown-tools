@@ -11788,5 +11788,35 @@
     "article_link": "https://hugovk.dev/blog/2026/cheerio-pyio/",
     "discussion_link": "https://lobste.rs/s/ywxsxr/cheerio_pyio",
     "title": "Cheerio, _pyio"
+  },
+  "@lobstersgram:1977": {
+    "telegraph_link": "https://telegra.ph/Lobsters-NYC-Meetup-on-the-11th-of-December--Lobsters-12-11",
+    "article_link": "https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december",
+    "discussion_link": "https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december",
+    "title": "Lobsters NYC Meetup on the 11th of December"
+  },
+  "@lobstersgram:1978": {
+    "telegraph_link": "https://telegra.ph/Why-Nobody-Made-C-Memory-Safe-Until-Now-with-Filip-Pizlo-12-11",
+    "article_link": "https://www.youtube.com/watch?v=_SGloEchcog",
+    "discussion_link": "https://lobste.rs/s/e3739j/why_nobody_made_c_memory_safe_until_now",
+    "title": "Why Nobody Made C Memory Safe, Until Now"
+  },
+  "@lobstersgram:1979": {
+    "telegraph_link": "https://telegra.ph/Why-UUIDs-wont-protect-your-secrets-12-11",
+    "article_link": "https://alexsci.com/blog/uuids-and-idor/",
+    "discussion_link": "https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets",
+    "title": "Why UUIDs won't protect your secrets"
+  },
+  "@lobstersgram:1980": {
+    "telegraph_link": "https://telegra.ph/PEP-440-Specifiers-A-messy-abstraction-that-took--11-years-to-implement-correctly---notatallshaw-12-11",
+    "article_link": "https://notatallshaw.dev/specifiers/",
+    "discussion_link": "https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction",
+    "title": "PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly"
+  },
+  "@lobstersgram:1981": {
+    "telegraph_link": "https://telegra.ph/A-better-description-of-lsm-trees-12-11",
+    "article_link": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+    "discussion_link": "https://lobste.rs/s/v4zlpd/better_description_lsm_trees",
+    "title": "A better description of lsm trees"
   }
 }
