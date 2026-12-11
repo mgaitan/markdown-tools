@@ -11818,5 +11818,17 @@
     "article_link": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
     "discussion_link": "https://lobste.rs/s/v4zlpd/better_description_lsm_trees",
     "title": "A better description of lsm trees"
+  },
+  "@lobstersgram:1982": {
+    "telegraph_link": "https://telegra.ph/Simple-Self-Sovereign-OpenBadges-V2---Terence-Edens-Blog-12-11",
+    "article_link": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/",
+    "discussion_link": "https://lobste.rs/s/tedgs8/simple_self_sovereign_openbadges_v2",
+    "title": "Simple Self-Sovereign OpenBadges (V2)"
+  },
+  "@lobstersgram:1983": {
+    "telegraph_link": "https://telegra.ph/The-More-Dependencies-the-Better--Dmitrii-Aleksandrov-12-11",
+    "article_link": "https://home.expurple.me/posts/the-more-dependencies-the-better/",
+    "discussion_link": "https://lobste.rs/s/6iac9q/more_dependencies_better",
+    "title": "The More Dependencies, the Better"
   }
 }
