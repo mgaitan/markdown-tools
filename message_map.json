@@ -11830,5 +11830,29 @@
     "article_link": "https://home.expurple.me/posts/the-more-dependencies-the-better/",
     "discussion_link": "https://lobste.rs/s/6iac9q/more_dependencies_better",
     "title": "The More Dependencies, the Better"
+  },
+  "@lobstersgram:1984": {
+    "telegraph_link": "https://telegra.ph/Cloudflares-forced-withdrawal-of-1111-from-Belgium--Cloudflare-Blog-12-12",
+    "article_link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "discussion_link": "https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from",
+    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium"
+  },
+  "@lobstersgram:1985": {
+    "telegraph_link": "https://telegra.ph/The-x86-64-levels-do-not-match-the-hardware---Daniel-Lemires-blog-12-12",
+    "article_link": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+    "discussion_link": "https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware",
+    "title": "The x86-64 levels do not match the hardware"
+  },
+  "@lobstersgram:1986": {
+    "telegraph_link": "https://telegra.ph/VAGUE-Desktop-Project-12-12",
+    "article_link": "https://vague-desktop.org/",
+    "discussion_link": "https://lobste.rs/s/loe1wi/vague_desktop_project",
+    "title": "VAGUE Desktop Project"
+  },
+  "@lobstersgram:1987": {
+    "telegraph_link": "https://telegra.ph/Austin-TX-Lobsters-meetup--Lobsters-12-12",
+    "article_link": "https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup",
+    "discussion_link": "https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup",
+    "title": "Austin, TX Lobsters meetup?"
   }
 }
