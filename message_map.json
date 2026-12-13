@@ -11872,5 +11872,35 @@
     "article_link": "https://joshua.hu/chatgpt-fail-loading-firefox",
     "discussion_link": "https://lobste.rs/s/cbgc4k/wtf_is_ns_error_invalid_content_encoding",
     "title": "WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?"
+  },
+  "@lobstersgram:1991": {
+    "telegraph_link": "https://telegra.ph/Sonys-Camera-BootROM-Backdoor--Blog-12-13-2",
+    "article_link": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+    "discussion_link": "https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor",
+    "title": "Sony's Camera BootROM Backdoor"
+  },
+  "@lobstersgram:1992": {
+    "telegraph_link": "https://telegra.ph/GitHub---Tritlomicroecta-Microecta-is-to-ecta-as-microlens-is-to-lens--Matthías-Páll-Gissurarson-12-13",
+    "article_link": "https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/",
+    "discussion_link": "https://lobste.rs/s/kyod9r/microecta_lightweight_library_for",
+    "title": "microecta: A lightweight library for enumerative program synthesis"
+  },
+  "@lobstersgram:1993": {
+    "telegraph_link": "https://telegra.ph/Software-archaeology-a-hard-coded-check-for-Hyperterminal-in-WinExec--Joxean-Koret-12-13",
+    "article_link": "https://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/",
+    "discussion_link": "https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check",
+    "title": "Software archaeology: a hard-coded check for Hyperterminal in WinExec"
+  },
+  "@lobstersgram:1994": {
+    "telegraph_link": "https://telegra.ph/L4-In-Small-Pieces---Tonic-12-13",
+    "article_link": "https://tk.inc/blog/l4-in-small-pieces/",
+    "discussion_link": "https://lobste.rs/s/nfy9ny/l4_small_pieces",
+    "title": "L4 In Small Pieces"
+  },
+  "@lobstersgram:1995": {
+    "telegraph_link": "https://telegra.ph/Reminder-London-meetup-tomorrow-at-1pm--Lobsters-12-13",
+    "article_link": "https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm",
+    "discussion_link": "https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm",
+    "title": "Reminder: London meetup tomorrow at 1pm"
   }
 }
