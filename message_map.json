@@ -11854,5 +11854,23 @@
     "article_link": "https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup",
     "discussion_link": "https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup",
     "title": "Austin, TX Lobsters meetup?"
+  },
+  "@lobstersgram:1988": {
+    "telegraph_link": "https://telegra.ph/Introducing-a-Proof-Annotation-Language-for-C--RiSE-MSR-Blog-12-13",
+    "article_link": "https://risemsr.github.io/blog/2026-12-12-palcs/",
+    "discussion_link": "https://lobste.rs/s/qaesxs/proof_annotation_language_for_c",
+    "title": "A Proof Annotation Language for C#"
+  },
+  "@lobstersgram:1989": {
+    "telegraph_link": "https://telegra.ph/A-Subexponential-Time-Algorithm-for-Elliptic-Curve-Discrete-Logarithm-12-13",
+    "article_link": "https://eprint.iacr.org/2026/3187",
+    "discussion_link": "https://lobste.rs/s/yatl0h/subexponential_time_algorithm_for",
+    "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm"
+  },
+  "@lobstersgram:1990": {
+    "telegraph_link": "https://telegra.ph/WTF-Is-NS-ERROR-INVALID-CONTENT-ENCODING-Debugging-ChatGPT-in-Firefox--Joshua-Rogers-Scribbles-12-13",
+    "article_link": "https://joshua.hu/chatgpt-fail-loading-firefox",
+    "discussion_link": "https://lobste.rs/s/cbgc4k/wtf_is_ns_error_invalid_content_encoding",
+    "title": "WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?"
   }
 }
