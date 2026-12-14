@@ -11902,5 +11902,35 @@
     "article_link": "https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm",
     "discussion_link": "https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm",
     "title": "Reminder: London meetup tomorrow at 1pm"
+  },
+  "@lobstersgram:1996": {
+    "telegraph_link": "https://telegra.ph/Our-position-on-Rex-and-Superlogical--Zellij-12-14",
+    "article_link": "https://zellij.dev/news/rex-closed-source/",
+    "discussion_link": "https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical",
+    "title": "Zellij: Our position on Rex and Superlogical"
+  },
+  "@lobstersgram:1997": {
+    "telegraph_link": "https://telegra.ph/Setting-the-DHCP-DNS-server-on-a-Funbox-SoftAtHome-router--Joshua-Rogers-Scribbles-12-14",
+    "article_link": "https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router",
+    "discussion_link": "https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox",
+    "title": "Setting the DHCP DNS server on a Funbox (SoftAtHome) router"
+  },
+  "@lobstersgram:1998": {
+    "telegraph_link": "https://telegra.ph/The-Universe-of-Discourse--There-are-two-kinds-of-theorems-12-14",
+    "article_link": "https://blog.plover.com/math/two-kinds-of-theorems.html",
+    "discussion_link": "https://lobste.rs/s/lzmmd7/there_are_two_kinds_theorems",
+    "title": "There are two kinds of theorems"
+  },
+  "@lobstersgram:1999": {
+    "telegraph_link": "https://telegra.ph/How-I-compute-an-opinionated-nerd-post-for-computer-nerds--A-journey-into-a-wild-pointer-12-14",
+    "article_link": "https://carette.xyz/posts/how_do_i_compute/",
+    "discussion_link": "https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for",
+    "title": "How I compute: an opinionated nerd post for computer nerds"
+  },
+  "@lobstersgram:2000": {
+    "telegraph_link": "https://telegra.ph/jank-is-being-renamed-to-ClojureNative-12-14",
+    "article_link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "discussion_link": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative",
+    "title": "jank is being renamed to ClojureNative"
   }
 }
