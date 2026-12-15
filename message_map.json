@@ -11932,5 +11932,23 @@
     "article_link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
     "discussion_link": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative",
     "title": "jank is being renamed to ClojureNative"
+  },
+  "@lobstersgram:2001": {
+    "telegraph_link": "https://telegra.ph/Poor-mans-dynamic-derivations--Farid-Zakarias-Blog-12-15",
+    "article_link": "https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations",
+    "discussion_link": "https://lobste.rs/s/6enx6f/poor_man_s_dynamic_derivations",
+    "title": "Poor man’s dynamic derivations"
+  },
+  "@lobstersgram:2002": {
+    "telegraph_link": "https://telegra.ph/Stop-the-STOP-CSAM-Act---A-Few-Thoughts-on-Cryptographic-Engineering-12-15",
+    "article_link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+    "discussion_link": "https://lobste.rs/s/uw6jqr/stop_stop_csam_act",
+    "title": "Stop the STOP CSAM Act"
+  },
+  "@lobstersgram:2003": {
+    "telegraph_link": "https://telegra.ph/Optimizing-Top-K-Per-Group-Queries-in-Apache-DataFusion---Apache-DataFusion-Blog-12-15",
+    "article_link": "https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/",
+    "discussion_link": "https://lobste.rs/s/y2qd5m/optimizing_top_k_per_group_queries_apache",
+    "title": "Optimizing Top-K Per Group Queries in Apache DataFusion"
   }
 }
