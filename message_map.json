@@ -11992,5 +11992,23 @@
     "article_link": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
     "discussion_link": "https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics",
     "title": "Fast Software Rendered 3D Graphics in an Interpreted Language"
+  },
+  "@lobstersgram:2011": {
+    "telegraph_link": "https://telegra.ph/building-a-query-system--arya-dradjica-12-16-2",
+    "article_link": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
+    "discussion_link": "https://lobste.rs/s/yoxodf/building_query_system",
+    "title": "building a query system"
+  },
+  "@lobstersgram:2012": {
+    "telegraph_link": "https://telegra.ph/The-Maths-Behind-Face-Morphing-in-1991-12-16",
+    "article_link": "https://www.youtube.com/watch?v=xAFb4Mo5ElQ&feature=youtu.be",
+    "discussion_link": "https://lobste.rs/s/gqhtr1/maths_behind_face_morphing_1991",
+    "title": "The Maths Behind Face Morphing in 1991"
+  },
+  "@lobstersgram:2013": {
+    "telegraph_link": "https://telegra.ph/HeimdallOS-why-we-forked-Talos-Linux-and-whats-in-the-new-release-12-16",
+    "article_link": "https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e",
+    "discussion_link": "https://lobste.rs/s/kcftxg/heimdallos_why_we_forked_talos_linux",
+    "title": "HeimdallOS: why we forked Talos Linux"
   }
 }
