@@ -11950,5 +11950,35 @@
     "article_link": "https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/",
     "discussion_link": "https://lobste.rs/s/y2qd5m/optimizing_top_k_per_group_queries_apache",
     "title": "Optimizing Top-K Per Group Queries in Apache DataFusion"
+  },
+  "@lobstersgram:2004": {
+    "telegraph_link": "https://telegra.ph/Cube-root-attacks-12-16",
+    "article_link": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+    "discussion_link": "https://lobste.rs/s/ur8sep/cube_root_attacks",
+    "title": "Cube-root attacks"
+  },
+  "@lobstersgram:2005": {
+    "telegraph_link": "https://telegra.ph/ISP-Column---December-2026-12-16",
+    "article_link": "https://ispcol.potaroo.net/2026-12/bdn.html",
+    "discussion_link": "https://lobste.rs/s/ngnp18/big_dumb_networks",
+    "title": "Big Dumb Networks"
+  },
+  "@lobstersgram:2006": {
+    "telegraph_link": "https://telegra.ph/the-one-ring-12-16",
+    "article_link": "https://joeyh.name/blog/entry/the_one_ring/",
+    "discussion_link": "https://lobste.rs/s/yqtvak/one_ring",
+    "title": "The one ring"
+  },
+  "@lobstersgram:2007": {
+    "telegraph_link": "https://telegra.ph/Computing-an-inverse-modulo-a-power-of-two--Math--Programming-12-16",
+    "article_link": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+    "discussion_link": "https://lobste.rs/s/cahfpp/computing_inverse_modulo_power_two",
+    "title": "Computing an inverse modulo a power of two"
+  },
+  "@lobstersgram:2008": {
+    "telegraph_link": "https://telegra.ph/Its-Not-Wasted-Data-12-16-2",
+    "article_link": "https://www.namtao.com/it-s-not-wasted-data/",
+    "discussion_link": "https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_training",
+    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI"
   }
 }
