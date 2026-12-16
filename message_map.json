@@ -11980,5 +11980,17 @@
     "article_link": "https://www.namtao.com/it-s-not-wasted-data/",
     "discussion_link": "https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_training",
     "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI"
+  },
+  "@lobstersgram:2009": {
+    "telegraph_link": "https://telegra.ph/Haiku-Activity--Contract-Report-November-2026--Haiku-Project-12-16",
+    "article_link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
+    "discussion_link": "https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november",
+    "title": "Haiku Activity & Contract Report, November 2026"
+  },
+  "@lobstersgram:2010": {
+    "telegraph_link": "https://telegra.ph/Fast-Software-Rendered-3D-Graphics-in-an-Interpreted-Language-12-16-3",
+    "article_link": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+    "discussion_link": "https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics",
+    "title": "Fast Software Rendered 3D Graphics in an Interpreted Language"
   }
 }
