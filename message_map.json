@@ -12010,5 +12010,35 @@
     "article_link": "https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e",
     "discussion_link": "https://lobste.rs/s/kcftxg/heimdallos_why_we_forked_talos_linux",
     "title": "HeimdallOS: why we forked Talos Linux"
+  },
+  "@lobstersgram:2014": {
+    "telegraph_link": "https://telegra.ph/Go-Contributions-in-the-LLM-Era---The-Go-Programming-Language-12-17",
+    "article_link": "https://go.dev/blog/llm-era",
+    "discussion_link": "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
+    "title": "Go Contributions in the LLM Era"
+  },
+  "@lobstersgram:2015": {
+    "telegraph_link": "https://telegra.ph/The-Apparent-End-Of-The-Road-For-Oracle-VirtualBox---Phoronix-12-17",
+    "article_link": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+    "discussion_link": "https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox",
+    "title": "The Apparent End Of The Road For Oracle VirtualBox"
+  },
+  "@lobstersgram:2016": {
+    "telegraph_link": "https://telegra.ph/MariaDB-Post-Auth-RCE--brosus-blog-12-17",
+    "article_link": "https://brosu.dev/posts/mariadb-postauth-rce/",
+    "discussion_link": "https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce",
+    "title": "MariaDB Post-Auth RCE"
+  },
+  "@lobstersgram:2017": {
+    "telegraph_link": "https://telegra.ph/PHP-News-Archive---2026-12-17",
+    "article_link": "https://www.php.net/archive/2026.php#2026-12-16-1",
+    "discussion_link": "https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release",
+    "title": "Upcoming Critical PHP Security Release"
+  },
+  "@lobstersgram:2018": {
+    "telegraph_link": "https://telegra.ph/Realtime-Linux-Beyond-PREEMPT-RT-A-Gentle-Introduction-to-Xenomai-12-17",
+    "article_link": "https://sigma-star.at/blog/2026/12/xenomai-intro/",
+    "discussion_link": "https://lobste.rs/s/xajfqh/realtime_linux_beyond_preempt_rt_gentle",
+    "title": "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai"
   }
 }
