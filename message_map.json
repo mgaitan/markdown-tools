@@ -12040,5 +12040,23 @@
     "article_link": "https://sigma-star.at/blog/2026/12/xenomai-intro/",
     "discussion_link": "https://lobste.rs/s/xajfqh/realtime_linux_beyond_preempt_rt_gentle",
     "title": "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai"
+  },
+  "@lobstersgram:2019": {
+    "telegraph_link": "https://telegra.ph/How-and-when-to-src-shellexports-codeguix-pull-like-a-pro-12-17",
+    "article_link": "https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html",
+    "discussion_link": "https://lobste.rs/s/e3jb0f/how_when_guix_pull_like_pro",
+    "title": "How and when to guix pull like a pro"
+  },
+  "@lobstersgram:2020": {
+    "telegraph_link": "https://telegra.ph/A-native-API-for-Linux-configuration-varlink--systemd-LWNnet-12-17",
+    "article_link": "https://lwn.net/Articles/1107815/",
+    "discussion_link": "https://lobste.rs/s/h3xgpc/native_api_for_linux_configuration",
+    "title": "A native API for Linux configuration: varlink + systemd"
+  },
+  "@lobstersgram:2021": {
+    "telegraph_link": "https://telegra.ph/Exploring-CPU-Caches--David-Álvarez-Rosa-12-17",
+    "article_link": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+    "discussion_link": "https://lobste.rs/s/z7biov/exploring_cpu_caches",
+    "title": "Exploring CPU Caches"
   }
 }
