@@ -12058,5 +12058,23 @@
     "article_link": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
     "discussion_link": "https://lobste.rs/s/z7biov/exploring_cpu_caches",
     "title": "Exploring CPU Caches"
+  },
+  "@lobstersgram:2022": {
+    "telegraph_link": "https://telegra.ph/Simple-Sudoku-Solvers-SIII-EIV-z3--Veits-Blog-12-17",
+    "article_link": "https://blog.veitheller.de/Simple_Sudoku_Solvers_SIII%2C_EIV%3A_z3.html",
+    "discussion_link": "https://lobste.rs/s/f6wpaa/simple_sudoku_solver_z3",
+    "title": "Simple Sudoku Solver in z3"
+  },
+  "@lobstersgram:2023": {
+    "telegraph_link": "https://telegra.ph/Rewriting-Paperback-in-Rust-mostly-by-hand---quinfyi-12-17",
+    "article_link": "https://quin.fyi/posts/paperback-rust.html",
+    "discussion_link": "https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand",
+    "title": "Rewriting Paperback in Rust, mostly by hand"
+  },
+  "@lobstersgram:2024": {
+    "telegraph_link": "https://telegra.ph/Detailed-View-of-iOS-Storage-including-System-Data--Sebastian-Kimberk-12-17",
+    "article_link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+    "discussion_link": "https://lobste.rs/s/u5yevo/detailed_view_ios_storage_including",
+    "title": "Detailed View of iOS Storage, including System Data"
   }
 }
