@@ -12076,5 +12076,35 @@
     "article_link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
     "discussion_link": "https://lobste.rs/s/u5yevo/detailed_view_ios_storage_including",
     "title": "Detailed View of iOS Storage, including System Data"
+  },
+  "@lobstersgram:2025": {
+    "telegraph_link": "https://telegra.ph/Universal-Pairing-of-Machines-12-17",
+    "article_link": "https://blog.cofree.coffee/2026-12-17-universal-pairing-of-machines/",
+    "discussion_link": "https://lobste.rs/s/fvgs0q/universal_pairing_machines",
+    "title": "Universal Pairing of Machines"
+  },
+  "@lobstersgram:2026": {
+    "telegraph_link": "https://telegra.ph/Offpunk-an-offline-first-command-line-browser-12-17",
+    "article_link": "https://offpunk.net/index.html",
+    "discussion_link": "https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line",
+    "title": "Offpunk, an offline-first command-line browser"
+  },
+  "@lobstersgram:2027": {
+    "telegraph_link": "https://telegra.ph/Termina-a-lightweight-Warp-style-terminal-written-in-Lyra--Lyra-12-17",
+    "article_link": "https://lyra-website.avrame.workers.dev/blog/termina/",
+    "discussion_link": "https://lobste.rs/s/nn74rz/termina_lightweight_warp_style_terminal",
+    "title": "Termina: a lightweight Warp-style terminal"
+  },
+  "@lobstersgram:2028": {
+    "telegraph_link": "https://telegra.ph/Even-old-CPUs-are-fast-Stop-assuming-cryptography-is-expensive---ignormatyk-12-17",
+    "article_link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+    "discussion_link": "https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming",
+    "title": "Even old CPUs are fast. Stop assuming cryptography is expensive"
+  },
+  "@lobstersgram:2029": {
+    "telegraph_link": "https://telegra.ph/Faster-Program-Loading-on-Linux-12-17-3",
+    "article_link": "https://arxiv.org/abs/2612.23814",
+    "discussion_link": "https://lobste.rs/s/csoobw/faster_program_loading_on_linux",
+    "title": "Faster Program Loading on Linux"
   }
 }
