@@ -12106,5 +12106,23 @@
     "article_link": "https://arxiv.org/abs/2612.23814",
     "discussion_link": "https://lobste.rs/s/csoobw/faster_program_loading_on_linux",
     "title": "Faster Program Loading on Linux"
+  },
+  "@lobstersgram:2030": {
+    "telegraph_link": "https://telegra.ph/Rendering-mermaid-diagrams-with-Lustre---blogkacaiidev-12-18",
+    "article_link": "https://blog.kacaii.dev/3n46vsd6u3k2t",
+    "discussion_link": "https://lobste.rs/s/6hs1qz/rendering_mermaid_diagrams_with_lustre",
+    "title": "Rendering mermaid diagrams with Lustre"
+  },
+  "@lobstersgram:2031": {
+    "telegraph_link": "https://telegra.ph/Enforcing-causally-ordered-message-delivery-on-the-senders-side---decomposition--al-12-18",
+    "article_link": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
+    "discussion_link": "https://lobste.rs/s/kmf9sr/enforcing_causally_ordered_message",
+    "title": "Enforcing causally-ordered message delivery on the sender’s side"
+  },
+  "@lobstersgram:2032": {
+    "telegraph_link": "https://telegra.ph/macOS-securityd-hands-the-System-keychain-master-key-to-any-process-12-18",
+    "article_link": "https://seriot.ch/security/macos_securityd_system.html",
+    "discussion_link": "https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain",
+    "title": "macOS securityd hands the System keychain master key to any process"
   }
 }
