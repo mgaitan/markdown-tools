@@ -12124,5 +12124,35 @@
     "article_link": "https://seriot.ch/security/macos_securityd_system.html",
     "discussion_link": "https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain",
     "title": "macOS securityd hands the System keychain master key to any process"
+  },
+  "@lobstersgram:2033": {
+    "telegraph_link": "https://telegra.ph/Correct-Software-II-What-Went-Wrong---Marcs-Blog-12-18",
+    "article_link": "https://brooker.co.za/blog/2026/12/08/incorrectness.html",
+    "discussion_link": "https://lobste.rs/s/7c6klc/correct_software_ii_what_went_wrong",
+    "title": "Correct Software II: What Went Wrong"
+  },
+  "@lobstersgram:2034": {
+    "telegraph_link": "https://telegra.ph/Some-final-thoughts-for-the-students-in-my-grad-PL-class---decomposition--al-12-18",
+    "article_link": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+    "discussion_link": "https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad",
+    "title": "Some final thoughts for the students in my grad PL class"
+  },
+  "@lobstersgram:2035": {
+    "telegraph_link": "https://telegra.ph/XOrg-Server-261-Released-As-First-Major-Version-In-Five-Years---Phoronix-12-18",
+    "article_link": "https://www.phoronix.com/news/X.Org-Server-26.1",
+    "discussion_link": "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five",
+    "title": "X.Org Server 26.1 Released (First Major In Five Years)"
+  },
+  "@lobstersgram:2036": {
+    "telegraph_link": "https://telegra.ph/RIP-Kovacs-12-18",
+    "article_link": "https://aphyr.com/posts/432-rip-kovacs",
+    "discussion_link": "https://lobste.rs/s/ofn27w/rip_kovacs",
+    "title": "RIP, Kovacs"
+  },
+  "@lobstersgram:2037": {
+    "telegraph_link": "https://telegra.ph/Making-a-tiny-FPGA--MCU-SoM-12-18",
+    "article_link": "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html",
+    "discussion_link": "https://lobste.rs/s/dvpzf1/making_tiny_fpga_mcu_som",
+    "title": "Making a tiny FPGA + MCU SoM"
   }
 }
