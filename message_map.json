@@ -12154,5 +12154,17 @@
     "article_link": "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html",
     "discussion_link": "https://lobste.rs/s/dvpzf1/making_tiny_fpga_mcu_som",
     "title": "Making a tiny FPGA + MCU SoM"
+  },
+  "@lobstersgram:2038": {
+    "telegraph_link": "https://telegra.ph/Formally-Verifying-Signals-Security-at-the-Machine-Code-Level-12-18-5",
+    "article_link": "https://arxiv.org/abs/2612.26424",
+    "discussion_link": "https://lobste.rs/s/oqgcfc/formally_verifying_signal_s_security_at",
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level"
+  },
+  "@lobstersgram:2039": {
+    "telegraph_link": "https://telegra.ph/What-are-you-doing-this-weekend--Lobsters-12-18",
+    "article_link": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
+    "discussion_link": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
+    "title": "What are you doing this weekend?"
   }
 }
