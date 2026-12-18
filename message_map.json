@@ -12166,5 +12166,35 @@
     "article_link": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
     "discussion_link": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
     "title": "What are you doing this weekend?"
+  },
+  "@lobstersgram:2040": {
+    "telegraph_link": "https://telegra.ph/Feed-readers-have-colossal-screaming-design-issues-12-18",
+    "article_link": "https://dynomight.net/feed-readers/",
+    "discussion_link": "https://lobste.rs/s/0tev1o/feed_readers_have_design_issues",
+    "title": "Feed readers have design issues"
+  },
+  "@lobstersgram:2041": {
+    "telegraph_link": "https://telegra.ph/Go-256-bit-ECC-and-Post-Quantum-Cryptography---The-Go-Programming-Language-12-18-2",
+    "article_link": "https://go.dev/blog/go-256ecc-pqc",
+    "discussion_link": "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography",
+    "title": "Go, 256-bit ECC, and Post-Quantum Cryptography"
+  },
+  "@lobstersgram:2042": {
+    "telegraph_link": "https://telegra.ph/Mend-Renovate-celebrates-its-10th-anniversary--Mend-12-18",
+    "article_link": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
+    "discussion_link": "https://lobste.rs/s/u1kntt/renovate_celebrates_its_10th",
+    "title": "Renovate celebrates its 10th anniversary"
+  },
+  "@lobstersgram:2043": {
+    "telegraph_link": "https://telegra.ph/xkcd-Internet-Friends-12-18",
+    "article_link": "https://xkcd.com/3338/",
+    "discussion_link": "https://lobste.rs/s/zxir67/internet_friends",
+    "title": "Internet Friends"
+  },
+  "@lobstersgram:2044": {
+    "telegraph_link": "https://telegra.ph/Devine-Lu-Linvega---Computers-in-Amber--Øredev-2026-12-18-2",
+    "article_link": "https://www.youtube.com/watch?v=LctBimd4ewk",
+    "discussion_link": "https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev",
+    "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026"
   }
 }
