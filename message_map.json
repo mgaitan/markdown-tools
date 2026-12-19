@@ -12220,5 +12220,29 @@
     "article_link": "https://pooladkhay.com/posts/virtualization-research-on-microkernels/",
     "discussion_link": "https://lobste.rs/s/rpzl1n/virtualization_research_on",
     "title": "Virtualization Research on Microkernels"
+  },
+  "@lobstersgram:2049": {
+    "telegraph_link": "https://telegra.ph/A-Cascaded-Approach-to-Duplex-Problems--Avartha-12-19",
+    "article_link": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+    "discussion_link": "https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems",
+    "title": "A Cascaded Approach to Duplex Problems"
+  },
+  "@lobstersgram:2050": {
+    "telegraph_link": "https://telegra.ph/Talk---Practical-Pigment-Mixing-for-Digital-Painting-12-19",
+    "article_link": "https://www.youtube.com/watch?v=_qa5iWdfNKg",
+    "discussion_link": "https://lobste.rs/s/gv9kwt/practical_pigment_mixing_for_digital",
+    "title": "Practical Pigment Mixing for Digital Painting"
+  },
+  "@lobstersgram:2051": {
+    "telegraph_link": "https://telegra.ph/With-Zen-6-AMD-remains-the-memory-level-parallelism-champion---Daniel-Lemires-blog-12-19",
+    "article_link": "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/",
+    "discussion_link": "https://lobste.rs/s/oazf8s/with_zen_6_amd_remains_memory_level",
+    "title": "With Zen 6, AMD remains the memory-level parallelism champion"
+  },
+  "@lobstersgram:2052": {
+    "telegraph_link": "https://telegra.ph/Former-VirtualBox-Developers-Looking-At-Creating-A-Fork-So-It-Wont-Perish---Phoronix-12-19",
+    "article_link": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+    "discussion_link": "https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at",
+    "title": "Former VirtualBox Developers Looking At Creating A Fork"
   }
 }
