@@ -12196,5 +12196,29 @@
     "article_link": "https://www.youtube.com/watch?v=LctBimd4ewk",
     "discussion_link": "https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev",
     "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026"
+  },
+  "@lobstersgram:2045": {
+    "telegraph_link": "https://telegra.ph/byhandwebsite-12-19",
+    "article_link": "https://byhand.website/",
+    "discussion_link": "https://lobste.rs/s/vm4z4s/byhand_website",
+    "title": "byhand.website"
+  },
+  "@lobstersgram:2046": {
+    "telegraph_link": "https://telegra.ph/Artin---Introducing-HTC-The-Haskell-Typechecker-12-19",
+    "article_link": "https://artingh.com/posts/introducing-htc/index.html",
+    "discussion_link": "https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker",
+    "title": "Introducing HTC, The Haskell Typechecker"
+  },
+  "@lobstersgram:2047": {
+    "telegraph_link": "https://telegra.ph/5-years-and-100Gb-of-offline-web-browsing-12-19",
+    "article_link": "https://ploum.net/2026-12-17-5years-offpunk.html",
+    "discussion_link": "https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing",
+    "title": "5 years and 100Gb of offline web browsing"
+  },
+  "@lobstersgram:2048": {
+    "telegraph_link": "https://telegra.ph/virtualization-research-on-microkernels-12-19",
+    "article_link": "https://pooladkhay.com/posts/virtualization-research-on-microkernels/",
+    "discussion_link": "https://lobste.rs/s/rpzl1n/virtualization_research_on",
+    "title": "Virtualization Research on Microkernels"
   }
 }
