@@ -12262,5 +12262,29 @@
     "article_link": "https://blog.cappnc.org/blog/alphafold-part-two/",
     "discussion_link": "https://lobste.rs/s/rwmfbm/what_was_alphafold",
     "title": "What Was AlphaFold?"
+  },
+  "@lobstersgram:2056": {
+    "telegraph_link": "https://telegra.ph/SHIGURE-Connecting-Software-Architecture-Analysis-and-Evolution-in-One-Geometry-12-19",
+    "article_link": "https://arxiv.org/abs/2612.22869",
+    "discussion_link": "https://lobste.rs/s/gigi1h/shigure_connecting_software",
+    "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry"
+  },
+  "@lobstersgram:2057": {
+    "telegraph_link": "https://telegra.ph/Are-we-over-Electron-yet-12-19",
+    "article_link": "https://areweoverelectronyet.com/",
+    "discussion_link": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
+    "title": "Are we over Electron yet?"
+  },
+  "@lobstersgram:2058": {
+    "telegraph_link": "https://telegra.ph/I-think-City-Wikis-could-make-the-internet-kinda-fun-again--Weird-Gloop-12-19",
+    "article_link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "discussion_link": "https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet",
+    "title": "I think City Wikis could make the internet kinda fun again"
+  },
+  "@lobstersgram:2059": {
+    "telegraph_link": "https://telegra.ph/8-years-with-Gleam-12-19-2",
+    "article_link": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
+    "discussion_link": "https://lobste.rs/s/rhejhq/8_years_with_gleam",
+    "title": "8 years with Gleam"
   }
 }
