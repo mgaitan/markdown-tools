@@ -12244,5 +12244,23 @@
     "article_link": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
     "discussion_link": "https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at",
     "title": "Former VirtualBox Developers Looking At Creating A Fork"
+  },
+  "@lobstersgram:2053": {
+    "telegraph_link": "https://telegra.ph/Concurrency-in-the-Linux-IP-stack-using-RSS-and-IP-fragmentation---Project-Zero-12-19",
+    "article_link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+    "discussion_link": "https://lobste.rs/s/iz3or3/concurrency_linux_ip_stack_using_rss_ip",
+    "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation"
+  },
+  "@lobstersgram:2054": {
+    "telegraph_link": "https://telegra.ph/マリウス--Ultra-Portable-Data-Center-Part-Three-12-19",
+    "article_link": "https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three/",
+    "discussion_link": "https://lobste.rs/s/0xbxai/ultra_portable_data_center_part_three",
+    "title": "Ultra-Portable Data Center: Part Three"
+  },
+  "@lobstersgram:2055": {
+    "telegraph_link": "https://telegra.ph/What-Was-AlphaFold-or-What-We-Talk-About-When-We-Talk-About-AI-Curing-Cancer-Pt-2---AAUP-NC-Critical-AI-Policy-Project-12-19",
+    "article_link": "https://blog.cappnc.org/blog/alphafold-part-two/",
+    "discussion_link": "https://lobste.rs/s/rwmfbm/what_was_alphafold",
+    "title": "What Was AlphaFold?"
   }
 }
