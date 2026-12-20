@@ -12340,5 +12340,23 @@
     "article_link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
     "discussion_link": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving",
     "title": "Brilliant Computer Chip Diné Weaving"
+  },
+  "@lobstersgram:2069": {
+    "telegraph_link": "https://telegra.ph/Ruby-41-Is-the-Most-Memory-Efficient-Version-of-Ruby--Rails-at-Scale-12-20",
+    "article_link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+    "discussion_link": "https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version",
+    "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby"
+  },
+  "@lobstersgram:2070": {
+    "telegraph_link": "https://telegra.ph/Deploying-a-payphone-on-a-tiny-Pacific-Island-for-fun-and-zero-profit--Nick-vs-Networking-12-20",
+    "article_link": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
+    "discussion_link": "https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific",
+    "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit"
+  },
+  "@lobstersgram:2071": {
+    "telegraph_link": "https://telegra.ph/Semantic-Versioning-is-Dead---mikedalessio-12-20",
+    "article_link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+    "discussion_link": "https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead",
+    "title": "Semantic Versioning is Dead"
   }
 }
