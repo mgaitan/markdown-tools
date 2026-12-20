@@ -12358,5 +12358,35 @@
     "article_link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
     "discussion_link": "https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead",
     "title": "Semantic Versioning is Dead"
+  },
+  "@lobstersgram:2072": {
+    "telegraph_link": "https://telegra.ph/You-Can-Tell-12-20-3",
+    "article_link": "https://asciipr0n.com/bonnie/art.html",
+    "discussion_link": "https://lobste.rs/s/x1sqit/you_can_tell",
+    "title": "You can tell"
+  },
+  "@lobstersgram:2073": {
+    "telegraph_link": "https://telegra.ph/The-irony-behind-Annas-Archive-shutdown--A-journey-into-a-wild-pointer-12-20",
+    "article_link": "https://carette.xyz/posts/money_vs_justice/",
+    "discussion_link": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown",
+    "title": "The irony behind Anna's Archive shutdown"
+  },
+  "@lobstersgram:2074": {
+    "telegraph_link": "https://telegra.ph/Flatpak-STF-Finalizing-Terminal-Intent---Ignacy-Kuchcińskis-Blog-12-20",
+    "article_link": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+    "discussion_link": "https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal",
+    "title": "Now you can change GNOME default terminal"
+  },
+  "@lobstersgram:2075": {
+    "telegraph_link": "https://telegra.ph/Built-it-own-it--A-journey-into-a-wild-pointer-12-20",
+    "article_link": "https://carette.xyz/posts/one_project_all_responsible/",
+    "discussion_link": "https://lobste.rs/s/dqpj18/built_it_own_it",
+    "title": "Built it, own it"
+  },
+  "@lobstersgram:2076": {
+    "telegraph_link": "https://telegra.ph/Three-bugs-in-Anthropics-verified-Rattle-parser--modulovalue-12-20",
+    "article_link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "discussion_link": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
+    "title": "Three bugs in Anthropic's verified Rattle parser"
   }
 }
