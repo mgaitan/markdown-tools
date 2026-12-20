@@ -12316,5 +12316,29 @@
     "article_link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
     "discussion_link": "https://lobste.rs/s/2epvs0/adhd_simulator",
     "title": "The ADHD simulator"
+  },
+  "@lobstersgram:2065": {
+    "telegraph_link": "https://telegra.ph/Git-prepares-for-its-30-release-LWNnet-12-20",
+    "article_link": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
+    "discussion_link": "https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release",
+    "title": "Git prepares for its 3.0 release"
+  },
+  "@lobstersgram:2066": {
+    "telegraph_link": "https://telegra.ph/John-Lian--Is-this-a-pigeon-300-12-20",
+    "article_link": "https://johnlian.net/posts/wingdex/",
+    "discussion_link": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
+    "title": "Is this a pigeon? (×300)"
+  },
+  "@lobstersgram:2067": {
+    "telegraph_link": "https://telegra.ph/Channel-Binding--Prosodical-Thoughts-12-20",
+    "article_link": "https://blog.prosody.im/channel-binding/",
+    "discussion_link": "https://lobste.rs/s/vvvp9q/xmpp_channel_binding",
+    "title": "XMPP Channel Binding"
+  },
+  "@lobstersgram:2068": {
+    "telegraph_link": "https://telegra.ph/Brilliant-Computer-Chip-Diné-Weaving-12-20-2",
+    "article_link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "discussion_link": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving",
+    "title": "Brilliant Computer Chip Diné Weaving"
   }
 }
