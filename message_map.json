@@ -12418,5 +12418,23 @@
     "article_link": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
     "discussion_link": "https://lobste.rs/s/r0swnt/adobe_must_die",
     "title": "Adobe Must Die"
+  },
+  "@lobstersgram:2082": {
+    "telegraph_link": "https://telegra.ph/Unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case--OpenAI-12-21",
+    "article_link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "discussion_link": "https://lobste.rs/s/zorod5/unexpected_goal_drift_during_use",
+    "title": "Unexpected goal drift during use of an internal model outside its approved safety case"
+  },
+  "@lobstersgram:2083": {
+    "telegraph_link": "https://telegra.ph/yubikey-agent-Now-with-Post-Quantum-SSH-Keys-12-21-6",
+    "article_link": "https://words.filippo.io/yubikey-agent-pqc/",
+    "discussion_link": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
+    "title": "yubikey-agent, Now with Post-Quantum SSH Keys"
+  },
+  "@lobstersgram:2084": {
+    "telegraph_link": "https://telegra.ph/How-I-made-a-custom-game-engine-and-released-my-first-indie-game-12-21",
+    "article_link": "https://www.youtube.com/watch?v=vgLJN18-FWI",
+    "discussion_link": "https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my",
+    "title": "How I made a custom game engine and released my first indie game"
   }
 }
