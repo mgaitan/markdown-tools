@@ -12460,5 +12460,35 @@
     "article_link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
     "discussion_link": "https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform",
     "title": "Working on Servo and improving the web platform for everyone"
+  },
+  "@lobstersgram:2089": {
+    "telegraph_link": "https://telegra.ph/Freedom-of-Association-counts-for-your-forge---cobbles-12-21",
+    "article_link": "https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge",
+    "discussion_link": "https://lobste.rs/s/o6plmd/freedom_association_counts_for_your",
+    "title": "Freedom of Association counts for your forge"
+  },
+  "@lobstersgram:2090": {
+    "telegraph_link": "https://telegra.ph/GitHub-Apps-now-trust-Actions-workflows-as-credentials---GitHub-Changelog-12-21",
+    "article_link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+    "discussion_link": "https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows",
+    "title": "GitHub Apps now trust Actions workflows as credentials"
+  },
+  "@lobstersgram:2091": {
+    "telegraph_link": "https://telegra.ph/Temporal-v10-temporal-rs-is-now-temporal--Boa-JS-12-21",
+    "article_link": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
+    "discussion_link": "https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal",
+    "title": "Temporal v1.0: temporal_rs is now temporal"
+  },
+  "@lobstersgram:2092": {
+    "telegraph_link": "https://telegra.ph/The-NetBSD-Underneath-Xen-NVMM-and-ZFS---IT-Notes-12-21-2",
+    "article_link": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+    "discussion_link": "https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs",
+    "title": "The NetBSD Underneath Xen, NVMM and ZFS"
+  },
+  "@lobstersgram:2093": {
+    "telegraph_link": "https://telegra.ph/Making-sure-youre-not-a-bot-12-21",
+    "article_link": "https://openwrt.org/releases/25.12/notes-25.12.7",
+    "discussion_link": "https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release",
+    "title": "OpenWrt 25.12.7 - Service Release"
   }
 }
