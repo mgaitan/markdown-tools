@@ -12436,5 +12436,29 @@
     "article_link": "https://www.youtube.com/watch?v=vgLJN18-FWI",
     "discussion_link": "https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my",
     "title": "How I made a custom game engine and released my first indie game"
+  },
+  "@lobstersgram:2085": {
+    "telegraph_link": "https://telegra.ph/The-Invisible-Prison-12-21",
+    "article_link": "https://www.youtube.com/watch?v=8v0lqe8j58Y",
+    "discussion_link": "https://lobste.rs/s/kwsiyu/invisible_prison",
+    "title": "The Invisible Prison"
+  },
+  "@lobstersgram:2086": {
+    "telegraph_link": "https://telegra.ph/Guix-deployed-on-Top-500-supercomputer-Adastra-12-21",
+    "article_link": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
+    "discussion_link": "https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer",
+    "title": "Guix deployed on Top-500 supercomputer Adastra"
+  },
+  "@lobstersgram:2087": {
+    "telegraph_link": "https://telegra.ph/What-are-you-doing-this-week--Lobsters-12-21",
+    "article_link": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
+    "discussion_link": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
+    "title": "What are you doing this week?"
+  },
+  "@lobstersgram:2088": {
+    "telegraph_link": "https://telegra.ph/Working-on-Servo-and-improving-the-web-platform-for-everyone-12-21-5",
+    "article_link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+    "discussion_link": "https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform",
+    "title": "Working on Servo and improving the web platform for everyone"
   }
 }
