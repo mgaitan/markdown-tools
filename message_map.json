@@ -12490,5 +12490,23 @@
     "article_link": "https://openwrt.org/releases/25.12/notes-25.12.7",
     "discussion_link": "https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release",
     "title": "OpenWrt 25.12.7 - Service Release"
+  },
+  "@lobstersgram:2094": {
+    "telegraph_link": "https://telegra.ph/C-Appreciation-curl-12-22",
+    "article_link": "https://aartaka.me/curl.html",
+    "discussion_link": "https://lobste.rs/s/m8pr2h/c_appreciation_curl",
+    "title": "C Appreciation: curl"
+  },
+  "@lobstersgram:2095": {
+    "telegraph_link": "https://telegra.ph/Highlights-from-Git-298---The-GitHub-Blog-12-22",
+    "article_link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "discussion_link": "https://lobste.rs/s/ywqqj1/highlights_from_git_2_98",
+    "title": "Highlights from Git 2.98"
+  },
+  "@lobstersgram:2096": {
+    "telegraph_link": "https://telegra.ph/Pattern-Matching-for-C29--Michael-Park-12-22",
+    "article_link": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+    "discussion_link": "https://lobste.rs/s/v42p9p/pattern_matching_for_c_29",
+    "title": "Pattern Matching for C++29"
   }
 }
