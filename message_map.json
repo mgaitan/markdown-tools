@@ -12508,5 +12508,29 @@
     "article_link": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
     "discussion_link": "https://lobste.rs/s/v42p9p/pattern_matching_for_c_29",
     "title": "Pattern Matching for C++29"
+  },
+  "@lobstersgram:2097": {
+    "telegraph_link": "https://telegra.ph/How-to-search-documents-we-cant-read--Confer-Blog-12-22",
+    "article_link": "https://confer.to/blog/2026/08/private-ai-document-search/",
+    "discussion_link": "https://lobste.rs/s/qwute8/how_search_documents_we_can_t_read",
+    "title": "How to search documents we can’t read"
+  },
+  "@lobstersgram:2098": {
+    "telegraph_link": "https://telegra.ph/The-Small-Website-Discoverability-Crisis--marginalianu-12-22",
+    "article_link": "https://www.marginalia.nu/log/19-website-discoverability-crisis/",
+    "discussion_link": "https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis",
+    "title": "The Small Website Discoverability Crisis"
+  },
+  "@lobstersgram:2099": {
+    "telegraph_link": "https://telegra.ph/rammux-Why-We-Wrote-Our-Own-TCP-Multiplexer--mirrord-by-MetalBear-12-22",
+    "article_link": "https://metalbear.com/blog/rammux/",
+    "discussion_link": "https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp",
+    "title": "rammux: Why We Wrote Our Own TCP Multiplexer"
+  },
+  "@lobstersgram:2100": {
+    "telegraph_link": "https://telegra.ph/How-well-does-your-favorite-database-simplify-a-WHERE-filter---The-Consensus-12-22",
+    "article_link": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
+    "discussion_link": "https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database",
+    "title": "How well does your favorite database simplify a WHERE filter?"
   }
 }
