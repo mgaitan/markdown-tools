@@ -12532,5 +12532,23 @@
     "article_link": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
     "discussion_link": "https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database",
     "title": "How well does your favorite database simplify a WHERE filter?"
+  },
+  "@lobstersgram:2101": {
+    "telegraph_link": "https://telegra.ph/Farewell---ETAOIN-SHRDLU---1978-12-22",
+    "article_link": "https://vimeo.com/127605643",
+    "discussion_link": "https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal",
+    "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)"
+  },
+  "@lobstersgram:2102": {
+    "telegraph_link": "https://telegra.ph/Unflattening-a-singleton-array-to-one-with-85070591730234615847396907784232501249-elements-12-22",
+    "article_link": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+    "discussion_link": "https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with",
+    "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements"
+  },
+  "@lobstersgram:2103": {
+    "telegraph_link": "https://telegra.ph/2027-will-be-a-pivotal-year-for-Rust--baby-steps-12-22",
+    "article_link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+    "discussion_link": "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust",
+    "title": "2027 will be a pivotal year for Rust"
   }
 }
