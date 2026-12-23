@@ -12634,5 +12634,35 @@
     "article_link": "https://www.alexvear.com/blog/dirigo/",
     "discussion_link": "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request",
     "title": "Dirigo: A fast and small Clojure HTTP request router engine"
+  },
+  "@lobstersgram:2118": {
+    "telegraph_link": "https://telegra.ph/Dirigo--Alex-Vear-12-23-2",
+    "article_link": "https://www.alexvear.com/blog/dirigo/",
+    "discussion_link": "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request",
+    "title": "Dirigo: A fast and small Clojure HTTP request router engine"
+  },
+  "@lobstersgram:2119": {
+    "telegraph_link": "https://telegra.ph/The-Joy-of-Missing-Out--luminousmen-12-23",
+    "article_link": "https://luminousmen.com/post/the-joy-of-missing-out/",
+    "discussion_link": "https://lobste.rs/s/givqzm/joy_missing_out",
+    "title": "The Joy of Missing Out"
+  },
+  "@lobstersgram:2120": {
+    "telegraph_link": "https://telegra.ph/Apple-has-a-private-CSS-property-to-add-Liquid-Glass-effects-to-web-content-12-23",
+    "article_link": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+    "discussion_link": "https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid",
+    "title": "Apple has a private CSS property to add Liquid Glass effects to web content"
+  },
+  "@lobstersgram:2121": {
+    "telegraph_link": "https://telegra.ph/CPU-313-GBs-12-23-2",
+    "article_link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "discussion_link": "https://lobste.rs/s/pod7yi/beating_optimized_cuda_by_18_with",
+    "title": "Beating optimized CUDA by 18% with ordinary Rust"
+  },
+  "@lobstersgram:2122": {
+    "telegraph_link": "https://telegra.ph/Bloom-a-wip-design-language-for-agentic-development--baby-steps-12-23",
+    "article_link": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/",
+    "discussion_link": "https://lobste.rs/s/lzueys/bloom_wip_design_language_for_agentic",
+    "title": "Bloom: a (wip) design language for agentic development"
   }
 }
