@@ -12694,5 +12694,29 @@
     "article_link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
     "discussion_link": "https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives",
     "title": "An 8-year-old Linux kernel flaw gives attackers root access"
+  },
+  "@lobstersgram:2128": {
+    "telegraph_link": "https://telegra.ph/The-Scene-Season-1--JUN-GROUP-PRODUCTIONS--Free-Download-Borrow-and-Streaming--Internet-Archive-12-24",
+    "article_link": "https://archive.org/details/the_scene_season_1",
+    "discussion_link": "https://lobste.rs/s/u6xqh9/scene_web_series",
+    "title": "The Scene web-series"
+  },
+  "@lobstersgram:2129": {
+    "telegraph_link": "https://telegra.ph/Introducing-Idno-20-12-24-2",
+    "article_link": "https://werd.io/introducing-idno-2-0/",
+    "discussion_link": "https://lobste.rs/s/4pd2lq/idno_2_0_community_platform_for_modern",
+    "title": "Idno 2.0: A community platform for the modern open web"
+  },
+  "@lobstersgram:2130": {
+    "telegraph_link": "https://telegra.ph/why-c-can-get-away-with-incomplete-arrays-being-a-real-type-but-hare-cant-12-24",
+    "article_link": "https://sebsite.pw/w/20260910-incompletearrays.html",
+    "discussion_link": "https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays",
+    "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't"
+  },
+  "@lobstersgram:2131": {
+    "telegraph_link": "https://telegra.ph/Spritely-Goblins-v0190-End-to-end-encrypted-relays---Spritely-Institute-12-24",
+    "article_link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+    "discussion_link": "https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted",
+    "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays"
   }
 }
