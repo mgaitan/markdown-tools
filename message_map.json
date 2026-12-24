@@ -12718,5 +12718,35 @@
     "article_link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
     "discussion_link": "https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted",
     "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays"
+  },
+  "@lobstersgram:2132": {
+    "telegraph_link": "https://telegra.ph/Database-theory-in-Lean--DBLib-12-24",
+    "article_link": "https://databasetheory.github.io/DBLib/",
+    "discussion_link": "https://lobste.rs/s/lg98sw/database_theory_lean_dblib",
+    "title": "Database theory in Lean · DBLib"
+  },
+  "@lobstersgram:2133": {
+    "telegraph_link": "https://telegra.ph/The-Rising-Cost-of-Securing-hyper---seanmonstar-12-24",
+    "article_link": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+    "discussion_link": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
+    "title": "The Rising Cost of Securing hyper"
+  },
+  "@lobstersgram:2134": {
+    "telegraph_link": "https://telegra.ph/Unlocking-the-power-of-SQLite-with-coffi-JDK-22-FFI-12-24",
+    "article_link": "https://www.youtube.com/watch?v=xZ8RDsTFksg",
+    "discussion_link": "https://lobste.rs/s/vhwecq/unlocking_power_sqlite_with_coffi_jdk_22",
+    "title": "Unlocking the power of SQLite with coffi (JDK 22 FFI)"
+  },
+  "@lobstersgram:2135": {
+    "telegraph_link": "https://telegra.ph/Standing-on-the-shoulders-of-giants-12-24-2",
+    "article_link": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/",
+    "discussion_link": "https://lobste.rs/s/rcikmo/standing_on_shoulders_giants",
+    "title": "Standing on the shoulders of giants"
+  },
+  "@lobstersgram:2136": {
+    "telegraph_link": "https://telegra.ph/Predictive-store-forwarding-on-Zen-3-12-24",
+    "article_link": "https://hexrat.cc/pages/blog/2026_12_23",
+    "discussion_link": "https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3",
+    "title": "Predictive store forwarding on Zen 3"
   }
 }
