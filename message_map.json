@@ -12748,5 +12748,23 @@
     "article_link": "https://hexrat.cc/pages/blog/2026_12_23",
     "discussion_link": "https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3",
     "title": "Predictive store forwarding on Zen 3"
+  },
+  "@lobstersgram:2137": {
+    "telegraph_link": "https://telegra.ph/AI-agents-look-a-lot-like-malware-says-Signals-Meredith-Whittaker-12-24",
+    "article_link": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+    "discussion_link": "https://lobste.rs/s/5ndm0d/ai_agents_look_lot_like_malware",
+    "title": "AI agents look a lot like malware"
+  },
+  "@lobstersgram:2138": {
+    "telegraph_link": "https://telegra.ph/Roc-is-sans-io--Arjun-Bajaj-12-24-2",
+    "article_link": "https://arjunbajaj.com/roc-is-sans-io/",
+    "discussion_link": "https://lobste.rs/s/dwk7u1/roc_is_sans_io",
+    "title": "Roc is sans-io"
+  },
+  "@lobstersgram:2139": {
+    "telegraph_link": "https://telegra.ph/If-You-Give-a-Module-a-Subtype--Considerations-on-Codecrafting---words-are-my-own-not-an-LLMs-12-24",
+    "article_link": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+    "discussion_link": "https://lobste.rs/s/xertbr/if_you_give_module_subtype",
+    "title": "If You Give a Module a Subtype"
   }
 }
