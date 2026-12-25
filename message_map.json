@@ -12778,5 +12778,29 @@
     "article_link": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
     "discussion_link": "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps",
     "title": "Migrating off Gmail in 14 easy steps"
+  },
+  "@lobstersgram:2142": {
+    "telegraph_link": "https://telegra.ph/Rendering-HTML-with-SXML-and-GNU-Guile---dthompson-12-25",
+    "article_link": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
+    "discussion_link": "https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015",
+    "title": "Rendering HTML with SXML and GNU Guile (2015)"
+  },
+  "@lobstersgram:2143": {
+    "telegraph_link": "https://telegra.ph/Distrobox-20-Released-Following-Rewrite-In-Go---Phoronix-12-25",
+    "article_link": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+    "discussion_link": "https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go",
+    "title": "Distrobox 2.0.0 released (rewritten in Go)"
+  },
+  "@lobstersgram:2144": {
+    "telegraph_link": "https://telegra.ph/Hundreds-of-papers-include-randomly-generated-data---Ars-Technica-12-25",
+    "article_link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+    "discussion_link": "https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly",
+    "title": "Hundreds of papers include randomly generated data (follow-up)"
+  },
+  "@lobstersgram:2145": {
+    "telegraph_link": "https://telegra.ph/TheA1200-from-a-Power-Users-Perspective--datagubbese-12-25",
+    "article_link": "https://datagubbe.se/emu1200/",
+    "discussion_link": "https://lobste.rs/s/de2kev/thea1200_from_power_user_s_perspective",
+    "title": "TheA1200 from a power user's perspective"
   }
 }
