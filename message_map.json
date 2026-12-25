@@ -12832,5 +12832,23 @@
     "article_link": "https://status.zerotier.com/posts/details/PEAUZTB",
     "discussion_link": "https://lobste.rs/s/folnqa/zerotier_data_security_incident",
     "title": "ZeroTier data security incident"
+  },
+  "@lobstersgram:2151": {
+    "telegraph_link": "https://telegra.ph/Gram-380-released-12-25-2",
+    "article_link": "https://gram-editor.com/posts/release-3.8.0/",
+    "discussion_link": "https://lobste.rs/s/pct003/gram_3_8_0_released",
+    "title": "Gram 3.8.0 released"
+  },
+  "@lobstersgram:2152": {
+    "telegraph_link": "https://telegra.ph/What-makes-a-Quantum-Programming-Language-12-25-3",
+    "article_link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+    "discussion_link": "https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language",
+    "title": "What makes a Quantum Programming Language?"
+  },
+  "@lobstersgram:2153": {
+    "telegraph_link": "https://telegra.ph/Dev-Mystery-Hunt---Trailer-12-25",
+    "article_link": "https://www.youtube.com/watch?v=GLnhonvVacE",
+    "discussion_link": "https://lobste.rs/s/psr9vz/dev_mystery_hunt",
+    "title": "Dev Mystery Hunt"
   }
 }
