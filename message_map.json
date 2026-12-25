@@ -12802,5 +12802,35 @@
     "article_link": "https://datagubbe.se/emu1200/",
     "discussion_link": "https://lobste.rs/s/de2kev/thea1200_from_power_user_s_perspective",
     "title": "TheA1200 from a power user's perspective"
+  },
+  "@lobstersgram:2146": {
+    "telegraph_link": "https://telegra.ph/AirDrop-Me-If-You-Can--Calif-12-25",
+    "article_link": "https://calif.io/research/airdrop",
+    "discussion_link": "https://lobste.rs/s/vzghrd/airdrop_me_if_you_can",
+    "title": "AirDrop Me If You Can"
+  },
+  "@lobstersgram:2147": {
+    "telegraph_link": "https://telegra.ph/mGBA-0110---mGBA-12-25",
+    "article_link": "https://mgba.io/2026/12/23/mgba-0.11.0/",
+    "discussion_link": "https://lobste.rs/s/zofm3d/mgba_0_11_0",
+    "title": "mGBA 0.11.0"
+  },
+  "@lobstersgram:2148": {
+    "telegraph_link": "https://telegra.ph/Microsoft-to-bring-native-NVMe-driver-to-Windows-11-dramatically-improving-SSD-performance-and-reducing-CPU-usage---new-driver-s-12-25",
+    "article_link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+    "discussion_link": "https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver",
+    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage"
+  },
+  "@lobstersgram:2149": {
+    "telegraph_link": "https://telegra.ph/Writing-an-ASan-Runtime-in-Zig-0---dzfrias-12-25",
+    "article_link": "https://dzfrias.dev/blog/asan-zig-0/",
+    "discussion_link": "https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0",
+    "title": "Writing an ASan Runtime in Zig #0"
+  },
+  "@lobstersgram:2150": {
+    "telegraph_link": "https://telegra.ph/ZeroTier-System-Status-12-25-3",
+    "article_link": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "discussion_link": "https://lobste.rs/s/folnqa/zerotier_data_security_incident",
+    "title": "ZeroTier data security incident"
   }
 }
