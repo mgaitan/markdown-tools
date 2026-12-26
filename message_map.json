@@ -12874,5 +12874,29 @@
     "article_link": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
     "discussion_link": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
     "title": "Happy Holidays to you and all of your folks"
+  },
+  "@lobstersgram:2158": {
+    "telegraph_link": "https://telegra.ph/oss-security---backdoor-in-upstream-anacron-since-Dec-2025-12-26",
+    "article_link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "discussion_link": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
+    "title": "backdoor in upstream anacron since Dec 2025"
+  },
+  "@lobstersgram:2159": {
+    "telegraph_link": "https://telegra.ph/My-vibe-coded-Go-WiFi-supplicant-gets-me-online---Michael-Stapelberg-12-26",
+    "article_link": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+    "discussion_link": "https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me",
+    "title": "My vibe-coded Go WiFi supplicant gets me online"
+  },
+  "@lobstersgram:2160": {
+    "telegraph_link": "https://telegra.ph/How-BART-works---BART-12-26",
+    "article_link": "https://gaissmai.github.io/bart/",
+    "discussion_link": "https://lobste.rs/s/b4uvul/how_bart_works",
+    "title": "How BART works"
+  },
+  "@lobstersgram:2161": {
+    "telegraph_link": "https://telegra.ph/The-Grug-Brained-AI-Developer-An-LLM-appendix-12-26-2",
+    "article_link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "discussion_link": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
+    "title": "The Grug Brained AI-Developer: An LLM appendix (2025)"
   }
 }
