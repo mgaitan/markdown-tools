@@ -12850,5 +12850,23 @@
     "article_link": "https://www.youtube.com/watch?v=GLnhonvVacE",
     "discussion_link": "https://lobste.rs/s/psr9vz/dev_mystery_hunt",
     "title": "Dev Mystery Hunt"
+  },
+  "@lobstersgram:2154": {
+    "telegraph_link": "https://telegra.ph/Futhark-10-released-12-26",
+    "article_link": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+    "discussion_link": "https://lobste.rs/s/s0q0jc/futhark_1_0_released",
+    "title": "Futhark 1.0 released"
+  },
+  "@lobstersgram:2155": {
+    "telegraph_link": "https://telegra.ph/IRC-docs-and-links-12-26",
+    "article_link": "https://ircdocs.horse/",
+    "discussion_link": "https://lobste.rs/s/zkkjzg/irc_docs_links",
+    "title": "IRC docs and links"
+  },
+  "@lobstersgram:2156": {
+    "telegraph_link": "https://telegra.ph/What-are-you-doing-this-weekend--Lobsters-12-26-2",
+    "article_link": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+    "discussion_link": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+    "title": "What are you doing this weekend?"
   }
 }
