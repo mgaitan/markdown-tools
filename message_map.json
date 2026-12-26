@@ -12898,5 +12898,29 @@
     "article_link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
     "discussion_link": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
     "title": "The Grug Brained AI-Developer: An LLM appendix (2025)"
+  },
+  "@lobstersgram:2162": {
+    "telegraph_link": "https://telegra.ph/A-protocol-for-malleable-software-12-26",
+    "article_link": "https://stevekrouse.com/fabric",
+    "discussion_link": "https://lobste.rs/s/qfjprq/protocol_for_malleable_software",
+    "title": "A protocol for malleable software"
+  },
+  "@lobstersgram:2163": {
+    "telegraph_link": "https://telegra.ph/Building-A-Skateboard-That-Talks-Trash-When-You-Dont-Land-Your-Tricks---Make-Art-with-Python-12-26",
+    "article_link": "https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/",
+    "discussion_link": "https://lobste.rs/s/mgqnsc/building_skateboard_talks_trash_when_you",
+    "title": "Building A Skateboard That Talks Trash When You Don’t Land Your Tricks"
+  },
+  "@lobstersgram:2164": {
+    "telegraph_link": "https://telegra.ph/Why-ralfjde-does-not-have-DNSSEC-any-more-or-a-case-study-in-how-not-to-handle-configuration-changes-12-26-2",
+    "article_link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "discussion_link": "https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case",
+    "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)"
+  },
+  "@lobstersgram:2165": {
+    "telegraph_link": "https://telegra.ph/Freenet-10--Freenet-12-26",
+    "article_link": "https://freenet.org/about/news/freenet-1-0/",
+    "discussion_link": "https://lobste.rs/s/dxvhd8/freenet_1_0",
+    "title": "Freenet 1.0"
   }
 }
