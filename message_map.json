@@ -12922,5 +12922,23 @@
     "article_link": "https://freenet.org/about/news/freenet-1-0/",
     "discussion_link": "https://lobste.rs/s/dxvhd8/freenet_1_0",
     "title": "Freenet 1.0"
+  },
+  "@lobstersgram:2166": {
+    "telegraph_link": "https://telegra.ph/Statement-of-purpose---about-sic-12-27-2",
+    "article_link": "https://sic.pm/about/purpose/",
+    "discussion_link": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans",
+    "title": "[sic] is by humans, for humans and about humans - statement of purpose"
+  },
+  "@lobstersgram:2167": {
+    "telegraph_link": "https://telegra.ph/NewsMerry-Christmas-2026-NEVER-SEEN---Hidden-Palace-12-27",
+    "article_link": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+    "discussion_link": "https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen",
+    "title": "News/Merry Christmas 2026! NEVER SEEN"
+  },
+  "@lobstersgram:2168": {
+    "telegraph_link": "https://telegra.ph/Glibc-cbrt-is-not-monotonic---dankwiki-the-wiki-of-nick-black-12-27",
+    "article_link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+    "discussion_link": "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic",
+    "title": "Glibc cbrt is not monotonic"
   }
 }
