@@ -12994,5 +12994,23 @@
     "article_link": "https://eprint.iacr.org/2026/3595",
     "discussion_link": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512",
     "title": "New Collision Attacks on SHA-512"
+  },
+  "@lobstersgram:2178": {
+    "telegraph_link": "https://telegra.ph/Multimedia-patents-MPEG-1-MPEG-2-and-MPEG-4-Visual--Jean-Baptiste-Kempf-12-27-2",
+    "article_link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+    "discussion_link": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4",
+    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual"
+  },
+  "@lobstersgram:2179": {
+    "telegraph_link": "https://telegra.ph/Dither-Programming-Language-12-27",
+    "article_link": "https://dither-lang.netlify.app/",
+    "discussion_link": "https://lobste.rs/s/8skmvv/dither_programming_language",
+    "title": "Dither Programming Language"
+  },
+  "@lobstersgram:2180": {
+    "telegraph_link": "https://telegra.ph/Live-Streams---40C3-Model-Citizens-Streaming-12-27",
+    "article_link": "https://streaming.media.ccc.de/40c3",
+    "discussion_link": "https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming",
+    "title": "40C3: Model Citizens Streaming"
   }
 }
