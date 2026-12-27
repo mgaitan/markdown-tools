@@ -12970,5 +12970,29 @@
     "article_link": "https://alexwlchan.net/2026/static-git/",
     "discussion_link": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site",
     "title": "Publishing Git repos with a static site generator"
+  },
+  "@lobstersgram:2174": {
+    "telegraph_link": "https://telegra.ph/Adventures-in-hipsterland-trying-out-JJ---Paul-Mairo-12-27",
+    "article_link": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
+    "discussion_link": "https://lobste.rs/s/jtabwc/adventures_hipsterland_trying_out_jj",
+    "title": "Adventures in hipsterland: trying out JJ"
+  },
+  "@lobstersgram:2175": {
+    "telegraph_link": "https://telegra.ph/Spooky-False-Sharing-at-a-Distance--orlpnet-12-27",
+    "article_link": "https://orlp.net/blog/spooky-false-sharing/",
+    "discussion_link": "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance",
+    "title": "Spooky False Sharing at a Distance"
+  },
+  "@lobstersgram:2176": {
+    "telegraph_link": "https://telegra.ph/Neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app---softwaremechanic-12-27",
+    "article_link": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+    "discussion_link": "https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault",
+    "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)"
+  },
+  "@lobstersgram:2177": {
+    "telegraph_link": "https://telegra.ph/New-Collision-Attacks-on-SHA-512-12-27-3",
+    "article_link": "https://eprint.iacr.org/2026/3595",
+    "discussion_link": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512",
+    "title": "New Collision Attacks on SHA-512"
   }
 }
