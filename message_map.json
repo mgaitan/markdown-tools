@@ -13042,5 +13042,29 @@
     "article_link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
     "discussion_link": "https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy",
     "title": "FM Radio Cartridge for Game Boy"
+  },
+  "@lobstersgram:2186": {
+    "telegraph_link": "https://telegra.ph/From-Sequential-to-Parallel-Maximum-Subarray-Sum-2-Electric-Boogaloo---Lilje-Due-12-28",
+    "article_link": "https://liljedue.dk/blog/maximum-subarray-sum-2/",
+    "discussion_link": "https://lobste.rs/s/ispedv/from_sequential_parallel_maximum",
+    "title": "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo"
+  },
+  "@lobstersgram:2187": {
+    "telegraph_link": "https://telegra.ph/Jucheware-Inside-the-Everyday-Software-of-North-Korean-IT-Workers---mediacccde-12-28",
+    "article_link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "discussion_link": "https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software",
+    "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]"
+  },
+  "@lobstersgram:2188": {
+    "telegraph_link": "https://telegra.ph/Ho-ho-ho-its-a-new-pkgsrc-2026Q4-branch-12-28-2",
+    "article_link": "https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html",
+    "discussion_link": "https://lobste.rs/s/6zk2a1/ho_ho_ho_it_s_new_pkgsrc_2026q4_branch",
+    "title": "Ho-ho-ho, it's a new pkgsrc (2026Q4) branch"
+  },
+  "@lobstersgram:2189": {
+    "telegraph_link": "https://telegra.ph/SQLite-with-synchronousNORMAL-without-losing-data---Blog-12-28",
+    "article_link": "https://obeli.sk/blog/group-fsync/",
+    "discussion_link": "https://lobste.rs/s/lr4qz1/sqlite_with_synchronous_normal_without",
+    "title": "SQLite with synchronous=NORMAL, without losing data"
   }
 }
