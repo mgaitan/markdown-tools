@@ -13024,5 +13024,23 @@
     "article_link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
     "discussion_link": "https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding",
     "title": "\"Goodbye, World!\" A funeral for coding"
+  },
+  "@lobstersgram:2183": {
+    "telegraph_link": "https://telegra.ph/Introduction---cargo-portable-12-28-2",
+    "article_link": "https://cargo-portable.netlify.app/",
+    "discussion_link": "https://lobste.rs/s/pcfvnq/cargo_portable_cross_compile_portable",
+    "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot"
+  },
+  "@lobstersgram:2184": {
+    "telegraph_link": "https://telegra.ph/XXX---Chronicae-Novis-Rebus-12-28-2",
+    "article_link": "https://chronicles.mad-scientist.club/tales/xxx/",
+    "discussion_link": "https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there",
+    "title": "30 years on Linux, and where I'm going from there"
+  },
+  "@lobstersgram:2185": {
+    "telegraph_link": "https://telegra.ph/Evan-Barger-FM-Radio-Cartridge-for-Game-Boy-12-28-2",
+    "article_link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+    "discussion_link": "https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy",
+    "title": "FM Radio Cartridge for Game Boy"
   }
 }
