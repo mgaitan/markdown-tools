@@ -13012,5 +13012,17 @@
     "article_link": "https://streaming.media.ccc.de/40c3",
     "discussion_link": "https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming",
     "title": "40C3: Model Citizens Streaming"
+  },
+  "@lobstersgram:2181": {
+    "telegraph_link": "https://telegra.ph/JSON-Huang-an-algorithm-for-parsing-JSON-on-GPUs-Part-1-maps-monoids-and-prefix-scans--chunkofcoalcom-12-28",
+    "article_link": "https://chunkofcoal.com/posts/gpu-json/",
+    "discussion_link": "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans"
+  },
+  "@lobstersgram:2182": {
+    "telegraph_link": "https://telegra.ph/Goodbye-World-A-funeral-for-coding---Terence-Edens-Blog-12-28",
+    "article_link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+    "discussion_link": "https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding",
+    "title": "\"Goodbye, World!\" A funeral for coding"
   }
 }
