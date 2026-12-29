@@ -13108,5 +13108,35 @@
     "article_link": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
     "discussion_link": "https://lobste.rs/s/dcizs5/building_statically_typed_shell",
     "title": "Building a statically typed shell"
+  },
+  "@lobstersgram:2197": {
+    "telegraph_link": "https://telegra.ph/18-The-Birth-of-386BSD-12-29-2",
+    "article_link": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+    "discussion_link": "https://lobste.rs/s/nherrd/birth_386bsd",
+    "title": "The Birth of 386BSD"
+  },
+  "@lobstersgram:2198": {
+    "telegraph_link": "https://telegra.ph/Small-quirky-needy-building-language-models-from-scratch---mediacccde-12-29-2",
+    "article_link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "discussion_link": "https://lobste.rs/s/edkzvc/small_quirky_needy_building_language",
+    "title": "Small, quirky, needy: building language models from scratch (CCC talk)"
+  },
+  "@lobstersgram:2199": {
+    "telegraph_link": "https://telegra.ph/youre-telling-me-a-QR-coded-this---mediacccde-12-29",
+    "article_link": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+    "discussion_link": "https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this",
+    "title": "youre telling me a QR coded this?"
+  },
+  "@lobstersgram:2200": {
+    "telegraph_link": "https://telegra.ph/When-a-Google-AI-Overview-sends-you-to-Baidu-URLs-and-theres-something-strange---MJ-Cachón-SEO-Consultant-in-Madrid-12-29",
+    "article_link": "https://www.mjcachon.com/en/blog/ai-overviews-baidu/",
+    "discussion_link": "https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu",
+    "title": "When a Google AI Overview sends you to Baidu URLs and… there's something “strange”"
+  },
+  "@lobstersgram:2201": {
+    "telegraph_link": "https://telegra.ph/Lite-XL-12-29",
+    "article_link": "https://lite-xl.com/playground/",
+    "discussion_link": "https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly",
+    "title": "Lite XL compiled into WebAssembly"
   }
 }
