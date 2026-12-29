@@ -13096,5 +13096,17 @@
     "article_link": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
     "discussion_link": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
     "title": "What are you doing this week?"
+  },
+  "@lobstersgram:2195": {
+    "telegraph_link": "https://telegra.ph/Game-of-Trees-moves-to-base-port-removed-12-29",
+    "article_link": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
+    "discussion_link": "https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port",
+    "title": "Game of Trees moves into OpenBSD base, port removed"
+  },
+  "@lobstersgram:2196": {
+    "telegraph_link": "https://telegra.ph/Building-a-statically-typed-shell-12-29",
+    "article_link": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+    "discussion_link": "https://lobste.rs/s/dcizs5/building_statically_typed_shell",
+    "title": "Building a statically typed shell"
   }
 }
