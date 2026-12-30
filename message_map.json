@@ -13138,5 +13138,23 @@
     "article_link": "https://lite-xl.com/playground/",
     "discussion_link": "https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly",
     "title": "Lite XL compiled into WebAssembly"
+  },
+  "@lobstersgram:2202": {
+    "telegraph_link": "https://telegra.ph/File-descriptors-with-strings-attached-LWNnet-12-30",
+    "article_link": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
+    "discussion_link": "https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached",
+    "title": "File descriptors with strings attached"
+  },
+  "@lobstersgram:2203": {
+    "telegraph_link": "https://telegra.ph/Anyone-else-still-proud-to-be-a-humanretard--Lobsters-12-30",
+    "article_link": "https://lobste.rs/s/s1k6oa/anyone_else_still_proud_be_human_retard",
+    "discussion_link": "https://lobste.rs/s/s1k6oa/anyone_else_still_proud_be_human_retard",
+    "title": "Anyone else still proud to be a human/retard?"
+  },
+  "@lobstersgram:2204": {
+    "telegraph_link": "https://telegra.ph/deployhut---Deploy-configs-for-sourcehut-pages-12-30",
+    "article_link": "https://deployhut.site/",
+    "discussion_link": "https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut",
+    "title": "deployhut: Deploy configs for sourcehut pages"
   }
 }
