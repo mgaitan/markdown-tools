@@ -13156,5 +13156,17 @@
     "article_link": "https://deployhut.site/",
     "discussion_link": "https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut",
     "title": "deployhut: Deploy configs for sourcehut pages"
+  },
+  "@lobstersgram:2205": {
+    "telegraph_link": "https://telegra.ph/Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates---Hannos-blog-12-30",
+    "article_link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+    "discussion_link": "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport",
+    "title": "Insecure RSA Keys in China's Passport-issuing certificates"
+  },
+  "@lobstersgram:2206": {
+    "telegraph_link": "https://telegra.ph/Modem-Citizens-Unleashing-Qualcomms-Hidden-RF-Capabilities---mediacccde-12-30",
+    "article_link": "https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities",
+    "discussion_link": "https://lobste.rs/s/ybhsup/modem_citizens_unleashing_qualcomm_s",
+    "title": "Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities"
   }
 }
