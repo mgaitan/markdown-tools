@@ -13168,5 +13168,35 @@
     "article_link": "https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities",
     "discussion_link": "https://lobste.rs/s/ybhsup/modem_citizens_unleashing_qualcomm_s",
     "title": "Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities"
+  },
+  "@lobstersgram:2207": {
+    "telegraph_link": "https://telegra.ph/How-Quake-3-changed-my-life--Admers-personal-website-12-30",
+    "article_link": "https://microfox.dev/blog/12-09-btx",
+    "discussion_link": "https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life",
+    "title": "How Quake 3 changed my life"
+  },
+  "@lobstersgram:2208": {
+    "telegraph_link": "https://telegra.ph/Unauthorized-exfiltration-from-a-testing-environment-12-30-5",
+    "article_link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "discussion_link": "https://lobste.rs/s/gr2lrw/unauthorized_exfiltration_from_testing",
+    "title": "Unauthorized exfiltration from a testing environment"
+  },
+  "@lobstersgram:2209": {
+    "telegraph_link": "https://telegra.ph/A-deep-dive-into-an-NSO-zero-click-iMessage-exploit-Remote-Code-Execution---Project-Zero-12-30",
+    "article_link": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+    "discussion_link": "https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage",
+    "title": "A deep dive into an NSO zero-click iMessage exploit (2021)"
+  },
+  "@lobstersgram:2210": {
+    "telegraph_link": "https://telegra.ph/Nice-Plaintext-Formats-12-30-2",
+    "article_link": "https://aartaka.me/plaintext-formats.html",
+    "discussion_link": "https://lobste.rs/s/c8ufwt/nice_plaintext_formats",
+    "title": "Nice Plaintext Formats"
+  },
+  "@lobstersgram:2211": {
+    "telegraph_link": "https://telegra.ph/oss-security---CVE-2026-157840-ConfusedTCP-Linux-remote-kernel-memory-corruption-on-default-configuration-from-v36-2012-09-30-to-12-30",
+    "article_link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "discussion_link": "https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp",
+    "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4"
   }
 }
