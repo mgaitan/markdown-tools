@@ -13228,5 +13228,29 @@
     "article_link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
     "discussion_link": "https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me",
     "title": "I just stole $960 from the lemmy.1095.me spambots"
+  },
+  "@lobstersgram:2217": {
+    "telegraph_link": "https://telegra.ph/TinyGo-on-a-Macintosh-Plus-12-31-2",
+    "article_link": "https://dave.cheney.net/tinygo-m68k/",
+    "discussion_link": "https://lobste.rs/s/kwb0tg/tinygo_on_macintosh_plus",
+    "title": "TinyGo on a Macintosh Plus"
+  },
+  "@lobstersgram:2218": {
+    "telegraph_link": "https://telegra.ph/32-of-the-top-100-Clojure-projects-have-licensing-or-provenance-gaps-12-31-2",
+    "article_link": "https://tomekw.com/clojure-licensing-gaps/",
+    "discussion_link": "https://lobste.rs/s/7lniyd/32_top_100_clojure_projects_have",
+    "title": "32 of the top 100 Clojure projects have licensing or provenance gaps"
+  },
+  "@lobstersgram:2219": {
+    "telegraph_link": "https://telegra.ph/London-meetup---24th-Jan-2027--Lobsters-12-31",
+    "article_link": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
+    "discussion_link": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
+    "title": "London meetup - 24th Jan 2027"
+  },
+  "@lobstersgram:2220": {
+    "telegraph_link": "https://telegra.ph/Troomi-Wireless-Military-Grade-Security-for-Kids-Zero-Grade-Security-in-Practice--Pentesterca-12-31",
+    "article_link": "https://pentester.ca/blog/troomi",
+    "discussion_link": "https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security",
+    "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice"
   }
 }
