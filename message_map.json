@@ -13198,5 +13198,35 @@
     "article_link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
     "discussion_link": "https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp",
     "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4"
+  },
+  "@lobstersgram:2212": {
+    "telegraph_link": "https://telegra.ph/Linux-man-pages-project-maintenance-LWNnet-12-31",
+    "article_link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+    "discussion_link": "https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained",
+    "title": "Linux man-pages are no longer maintained due to lack of funding"
+  },
+  "@lobstersgram:2213": {
+    "telegraph_link": "https://telegra.ph/Ivan-Molodetskikh-Amidst-the-December-holidays-Ive-got-a-new-niri---Mastodononline-12-31",
+    "article_link": "https://mastodon.online/@YaLTeR/117870110467920545",
+    "discussion_link": "https://lobste.rs/s/zlspto/niri_v26_12_released",
+    "title": "niri v26.12 released"
+  },
+  "@lobstersgram:2214": {
+    "telegraph_link": "https://telegra.ph/The-next-wave-of-software-innovation-will-come-from-removing-layers-12-31",
+    "article_link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "discussion_link": "https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come",
+    "title": "The next wave of software innovation will come from removing layers"
+  },
+  "@lobstersgram:2215": {
+    "telegraph_link": "https://telegra.ph/Why-is-everyone-excited-to-be-unemployed---naivefoal-12-31",
+    "article_link": "https://foal.neocities.org/post/llm_programming",
+    "discussion_link": "https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed",
+    "title": "Why is everyone excited to be unemployed?"
+  },
+  "@lobstersgram:2216": {
+    "telegraph_link": "https://telegra.ph/I-just-stole-960-from-the-lemmy1095me-spambots---Fediverse---Fedia-12-31",
+    "article_link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+    "discussion_link": "https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me",
+    "title": "I just stole $960 from the lemmy.1095.me spambots"
   }
 }
