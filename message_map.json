@@ -13276,5 +13276,35 @@
     "article_link": "https://blog.ofdisorder.de/blogs/006.html",
     "discussion_link": "https://lobste.rs/s/hmqabp/why_i_love_julia",
     "title": "Why I love Julia"
+  },
+  "@lobstersgram:2225": {
+    "telegraph_link": "https://telegra.ph/Robert-Krook---Posts---Bracket-Abstraction-over-Combinator-Graphs-12-31",
+    "article_link": "https://www.krook.dev/posts/graphbracket/post.html",
+    "discussion_link": "https://lobste.rs/s/cdtviq/bracket_abstraction_over_combinator",
+    "title": "Bracket Abstraction over Combinator Graphs"
+  },
+  "@lobstersgram:2226": {
+    "telegraph_link": "https://telegra.ph/Upgrading-SSH-keys--Hugo-van-Kemenade-12-31",
+    "article_link": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+    "discussion_link": "https://lobste.rs/s/cyikc0/upgrading_ssh_keys",
+    "title": "Upgrading SSH keys"
+  },
+  "@lobstersgram:2227": {
+    "telegraph_link": "https://telegra.ph/Whats-under-VLCs-Santa-Hat-12-31-3",
+    "article_link": "https://priyavr.at/blog/vlc-santa-hat/",
+    "discussion_link": "https://lobste.rs/s/i7fvar/what_s_under_vlc_s_santa_hat",
+    "title": "What's under VLC's Santa Hat?"
+  },
+  "@lobstersgram:2228": {
+    "telegraph_link": "https://telegra.ph/The-Contract-Is-the-DRM-or-That-One-Time-I-Was-an-Expert-Witness---Zyghost-12-31",
+    "article_link": "https://zyghost.com/articles/expert-witness.html",
+    "discussion_link": "https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert",
+    "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness"
+  },
+  "@lobstersgram:2229": {
+    "telegraph_link": "https://telegra.ph/Anchorsort-Simple-Stable-In-Place-On-log-n-Sorting--orlpnet-12-31-2",
+    "article_link": "https://orlp.net/blog/anchorsort/",
+    "discussion_link": "https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n",
+    "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
   }
 }
