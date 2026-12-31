@@ -13252,5 +13252,29 @@
     "article_link": "https://pentester.ca/blog/troomi",
     "discussion_link": "https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security",
     "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice"
+  },
+  "@lobstersgram:2221": {
+    "telegraph_link": "https://telegra.ph/From-Finding-Bugs-to-Shipping-Fixes-Scaling-Firefox-Security-in-the-Age-of-LLMs---mediacccde-12-31",
+    "article_link": "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
+    "discussion_link": "https://lobste.rs/s/calwi4/from_finding_bugs_shipping_fixes_scaling",
+    "title": "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs"
+  },
+  "@lobstersgram:2222": {
+    "telegraph_link": "https://telegra.ph/ChatGPT-Desktop-uploads-local-code-with-training-and-analytics-off--Mooth-12-31-2",
+    "article_link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "discussion_link": "https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off"
+  },
+  "@lobstersgram:2223": {
+    "telegraph_link": "https://telegra.ph/FOSSY-2026-Copyright-is-bad-actually-and-maybe-not-all-the-LLMs-are-by-Matthew-Garrett-12-31",
+    "article_link": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+    "discussion_link": "https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually",
+    "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett"
+  },
+  "@lobstersgram:2224": {
+    "telegraph_link": "https://telegra.ph/006---Why-I-love-Julia--Artemis-Blog-Zone-12-31",
+    "article_link": "https://blog.ofdisorder.de/blogs/006.html",
+    "discussion_link": "https://lobste.rs/s/hmqabp/why_i_love_julia",
+    "title": "Why I love Julia"
   }
 }
