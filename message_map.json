@@ -13306,5 +13306,35 @@
     "article_link": "https://orlp.net/blog/anchorsort/",
     "discussion_link": "https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n",
     "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
+  },
+  "@lobstersgram:2230": {
+    "telegraph_link": "https://telegra.ph/Where-to-find-me-01-01",
+    "article_link": "https://fasterthanli.me/articles/where-to-find-me-2027",
+    "discussion_link": "https://lobste.rs/s/k5ermq/where_find_me",
+    "title": "Where to find me"
+  },
+  "@lobstersgram:2231": {
+    "telegraph_link": "https://telegra.ph/Cryptographic-Algorithm-Transitions--CSRC-01-01",
+    "article_link": "https://csrc.nist.gov/projects/crypto-transitions",
+    "discussion_link": "https://lobste.rs/s/pos6bh/cryptographic_algorithm_transitions",
+    "title": "Cryptographic Algorithm Transitions"
+  },
+  "@lobstersgram:2232": {
+    "telegraph_link": "https://telegra.ph/Drawing-2D-SDFs-as-if-they-were-vector-shapes-01-01",
+    "article_link": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
+    "discussion_link": "https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector",
+    "title": "Drawing 2D SDFs as if they were vector shapes"
+  },
+  "@lobstersgram:2233": {
+    "telegraph_link": "https://telegra.ph/Meta-Should-Lobsters-allow-LaTeX-in-comments--Lobsters-01-01",
+    "article_link": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
+    "discussion_link": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
+    "title": "Meta: Should Lobsters allow LaTeX in comments?"
+  },
+  "@lobstersgram:2234": {
+    "telegraph_link": "https://telegra.ph/Two-notes-on-notation-01-01",
+    "article_link": "https://arxiv.org/abs/math/9205211",
+    "discussion_link": "https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992",
+    "title": "Two notes on notation (1992)"
   }
 }
