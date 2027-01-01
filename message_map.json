@@ -13336,5 +13336,29 @@
     "article_link": "https://arxiv.org/abs/math/9205211",
     "discussion_link": "https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992",
     "title": "Two notes on notation (1992)"
+  },
+  "@lobstersgram:2235": {
+    "telegraph_link": "https://telegra.ph/How-to-install-Anubis-on-SteamOS---Xe-Iaso-01-01",
+    "article_link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+    "discussion_link": "https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos",
+    "title": "How to install Anubis on SteamOS"
+  },
+  "@lobstersgram:2236": {
+    "telegraph_link": "https://telegra.ph/Supporting-UTF-1632-in-ClickHouse--hp77s-Blog-01-01",
+    "article_link": "https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support",
+    "discussion_link": "https://lobste.rs/s/4exoau/supporting_utf_16_32_clickhouse",
+    "title": "Supporting UTF-16/32 in ClickHouse"
+  },
+  "@lobstersgram:2237": {
+    "telegraph_link": "https://telegra.ph/Mitchell-Vitez-01-01",
+    "article_link": "https://vitez.me/functor-applicative-monad",
+    "discussion_link": "https://lobste.rs/s/m0faiw/functor_applicative_monad",
+    "title": "Functor, Applicative, Monad"
+  },
+  "@lobstersgram:2238": {
+    "telegraph_link": "https://telegra.ph/100R---permacomputing-101-01-01",
+    "article_link": "https://100r.co/site/permacomputing_101.html",
+    "discussion_link": "https://lobste.rs/s/ousfca/permacomputing_101_2025",
+    "title": "permacomputing 101 (2025)"
   }
 }
