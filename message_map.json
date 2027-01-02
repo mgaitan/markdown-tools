@@ -13432,5 +13432,17 @@
     "article_link": "https://www.postgresql.org/about/news/credcheck-v61-has-been-released-3511/",
     "discussion_link": "https://lobste.rs/s/zuu3nm/credcheck_v6_1_has_been_released",
     "title": "credcheck v6.1 has been released"
+  },
+  "@lobstersgram:2251": {
+    "telegraph_link": "https://telegra.ph/What-are-you-doing-this-weekend--Lobsters-01-02-2",
+    "article_link": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+    "discussion_link": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+    "title": "What are you doing this weekend?"
+  },
+  "@lobstersgram:2252": {
+    "telegraph_link": "https://telegra.ph/Navigating-The-Future-Of-Open-Source---Aeracode-01-02",
+    "article_link": "https://www.aeracode.org/2027/01/02/navigating-future-open-source/",
+    "discussion_link": "https://lobste.rs/s/0dbqlo/navigating_future_open_source",
+    "title": "Navigating The Future Of Open Source"
   }
 }
